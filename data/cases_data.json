@@ -1,0 +1,2252 @@
+[
+  {
+    "case_number": 1,
+    "title": "案例 1：实物与手绘涂鸦创意广告",
+    "prompt": "在干净的白色背景上设置一个极简主义和创意的广告。\n一个真实的 [真实物体] 集成到手绘黑色墨水涂鸦中，使用松散、俏皮的线条。[涂鸦概念] 以巧妙、富有想象力的方式与物体互动。在顶部或中心包含醒目的黑色 [广告文案] 文本。在底部清晰地放置 [品牌标志]。视觉效果应简洁、有趣、高对比度且概念巧妙。",
+    "description": "注意：请将提示词中的 [真实物体]、[涂鸦概念]、[广告文案] 和 [品牌标志] 替换为具体的细节。\n例如：\n[真实物体]：咖啡豆\n[涂鸦概念]：巨大的咖啡豆变成一个太空星球，一个小宇航员在它的表面插上旗帜\n[广告文案]：“探索浓郁风味”\n[品牌标志]：星巴克标志",
+    "contributor": "azed_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-Bt055iW47OUqRDOh-K0gZ.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/100/creative-ad-real-object-hand-drawn-doodle.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-Bt055iW47OUqRDOh-K0gZ.png?v=1",
+        "local_path": "images/case_001_img1.png",
+        "filename": "case_001_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/100/creative-ad-real-object-hand-drawn-doodle.png",
+        "local_path": "images/case_001_img2.png",
+        "filename": "case_001_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 2,
+    "title": "案例 2：黑白肖像艺术",
+    "prompt": "一幅高分辨率的黑白肖像艺术作品，采用编辑和美术摄影风格。背景采用柔和的渐变色，从中间灰色过渡到几乎纯白色，营造出深度和宁静感。精细的胶片颗粒感为图像增添了触感般的模拟柔软度，让人联想起经典的黑白摄影。\n\n在画面的右侧，哈利·波特的模糊但醒目的面孔从阴影中若隐若现，并非传统的姿势，而是仿佛被捕捉到沉思或呼吸的瞬间。只有他的一部分脸可见：也许是一只眼睛、一块颧骨、嘴唇的轮廓，唤起神秘、亲密和优雅的感觉。他的五官精致而深邃，散发着忧郁而诗意的美，而不显得过于戏剧化。\n\n柔和的定向光线，轻轻地漫射，抚摸着他的脸颊曲线或在他眼中闪闪发光——这是图像的情感核心。构图的其余部分则以充足的留白为主，故意保持简洁，让图像能够呼吸。图像中没有文字，没有标志——只有光影和情感的交响。\n\n整体氛围抽象却又深刻的人性化，如同 fleeting glance 或 half-remembered dream：亲密、永恒且令人心酸地美丽。",
+    "description": "",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-ameZsuCqj7Px_1-NLwLhj.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/99/harry-potter-black-white-portrait-art.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-ameZsuCqj7Px_1-NLwLhj.png?v=1",
+        "local_path": "images/case_002_img1.png",
+        "filename": "case_002_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/99/harry-potter-black-white-portrait-art.png",
+        "local_path": "images/case_002_img2.png",
+        "filename": "case_002_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 3,
+    "title": "案例 3：磨砂玻璃后的虚实对比剪影",
+    "prompt": "黑白照片显示磨砂或半透明表面后面的 [主体] 模糊剪影。[部分] 定义清晰，紧贴表面，与其余模糊不清的人物形成鲜明对比。背景是柔和的灰色渐变色调，增强了神秘和艺术的氛围。",
+    "description": "注意：请用生动、视觉冲击力强的细节替换 [主体] 和 [部分]，以强调“模糊主体+清晰部分”的对比。\n例如，将 [主体] 设置为“挥舞着一只手中红色光剑的西斯尊主”，将 [部分] 设置为“另一只手引导原力黑暗面”。",
+    "contributor": "umesh_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-pDsaB4o_oiNIjud_j5ypp.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/98/blurred-silhouette-frosted-glass.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-pDsaB4o_oiNIjud_j5ypp.png?v=1",
+        "local_path": "images/case_003_img1.png",
+        "filename": "case_003_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/98/blurred-silhouette-frosted-glass.png",
+        "local_path": "images/case_003_img2.png",
+        "filename": "case_003_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 4,
+    "title": "案例 4：可爱温馨的针织玩偶",
+    "prompt": "特写镜头，专业构图的照片展示了一个手工钩编的毛线娃娃，温柔地被两只手轻轻托着。娃娃呈圆形，具有 [上传图片] 角色的可爱 chibi 形象，色彩鲜明对比，细节丰富。抱着娃娃的手自然而温柔，手指姿势清晰可见，皮肤纹理和明暗过渡自然，传递出温暖逼真的触感。背景略微模糊，描绘的是室内环境，温暖的木制桌面和从窗户射入的自然光，营造出舒适而私密的氛围。整体图像传达出精湛工艺和珍视温暖的感觉。",
+    "description": "",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-FpVTUFWK2dhd1GSysOFdh.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/97/cute_cozy_knitted_doll.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-FpVTUFWK2dhd1GSysOFdh.png?v=1",
+        "local_path": "images/case_004_img1.png",
+        "filename": "case_004_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/97/cute_cozy_knitted_doll.png",
+        "local_path": "images/case_004_img2.png",
+        "filename": "case_004_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 5,
+    "title": "案例 5：定制动漫手办",
+    "prompt": "生成一个放置在桌面上的动漫风格手办照片，以休闲日常快照的视角呈现，如同用手机拍摄。手办模型基于附带的人物照片，准确再现人物照片中全身姿势、面部表情和服装风格，确保整个手办完全渲染。整体设计精美细致，头发和服装具有自然的柔和渐变色和精细纹理。风格偏向日式动漫，细节丰富，纹理逼真，外观精美。",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-qVK6fm-fP8a4-LxpaN7Ji.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/96/custom-anime-figure-from-photo.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-qVK6fm-fP8a4-LxpaN7Ji.png?v=1",
+        "local_path": "images/case_005_img1.png",
+        "filename": "case_005_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/96/custom-anime-figure-from-photo.png",
+        "local_path": "images/case_005_img2.png",
+        "filename": "case_005_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 6,
+    "title": "案例 6：自拍生成摇头娃娃",
+    "prompt": "将这张照片变成一个摇头娃娃：稍微放大头部，保持面部准确，并将身体卡通化。[将其放在书架上]。",
+    "description": "注意：请将提示词中的“[将其放在书架上]”替换成你想要的具体场景或背景，例如“将其放在书架上”或“将其放在办公桌上”或“将其放在纯色背景上”或“生成透明背景”。",
+    "contributor": "thisdudelikesAI",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-eJzwap7e7KsSwJofY3ij8.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/95/selfie-to-bobblehead-generator.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-eJzwap7e7KsSwJofY3ij8.png?v=1",
+        "local_path": "images/case_006_img1.png",
+        "filename": "case_006_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/95/selfie-to-bobblehead-generator.png",
+        "local_path": "images/case_006_img2.png",
+        "filename": "case_006_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 7,
+    "title": "案例 7：三只动物与地标自拍",
+    "prompt": "三只[动物类型]在标志性[地标]前拍摄的近距离自拍，在黄金时段拍摄，采用电影灯光。动物们靠近镜头，头部相触，模仿自拍姿势，展现快乐、惊讶和平静的表情。背景展现[地标]的完整建筑细节，柔和的灯光，温暖的氛围。采用摄影风格的写实卡通风格，细节高，比例1:1。",
+    "description": "注意：请将提示词中的“[动物类型]”和“[地标]”替换为具体的描述。",
+    "contributor": "berryxia_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-yAd6PqQMt86VX6Nh1QFCl.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/94/three_animals_selfie_at_landmark.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-yAd6PqQMt86VX6Nh1QFCl.png?v=1",
+        "local_path": "images/case_007_img1.png",
+        "filename": "case_007_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/94/three_animals_selfie_at_landmark.png",
+        "local_path": "images/case_007_img2.png",
+        "filename": "case_007_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 8,
+    "title": "案例 8：玻璃质感重塑",
+    "prompt": "根据下面的JSON美学重新纹理化附加的图像\n{\n  \"style\": \"photorealistic 3D render\",\n  \"material\": \"glass with transparent and iridescent effects\",\n  \"surface_texture\": \"smooth, polished with subtle reflections and refractive effects\",\n  \"lighting\": {\n    \"type\": \"studio HDRI\",\n    \"intensity\": \"high\",\n    \"direction\": \"angled top-left key light and ambient fill\",\n    \"accent_colors\": [\"blue\", \"green\", \"purple\"],\n    \"reflections\": true,\n    \"refractions\": true,\n    \"dispersion_effects\": true,\n    \"bloom\": true\n  },\n  \"color_scheme\": {\n    \"primary\": \"transparent with iridescent blue, green, and purple hues\",\n    \"secondary\": \"crystal-clear with subtle chromatic shifts\",\n    \"highlights\": \"soft, glowing accents reflecting rainbow-like effects\",\n    \"rim_light\": \"soft reflective light around edges\"\n  },\n  \"background\": {\n    \"color\": \"black\",\n    \"vignette\": true,\n    \"texture\": \"none\"\n  },\n  \"post_processing\": {\n    \"chromatic_aberration\": true,\n    \"glow\": true,\n    \"high_contrast\": true,\n    \"sharp_details\": true\n  }\n}",
+    "description": "注意：请使用GPT-4o根据此提示生成图像；使用Sora可能无法生成正确的风格。",
+    "contributor": "egeberkina",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-QCdSAN2IyigyHVVplpXGL.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/93/glass_retexturing.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-QCdSAN2IyigyHVVplpXGL.png?v=1",
+        "local_path": "images/case_008_img1.png",
+        "filename": "case_008_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/93/glass_retexturing.png",
+        "local_path": "images/case_008_img2.png",
+        "filename": "case_008_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 9,
+    "title": "案例 9：透视3D出屏效果",
+    "prompt": "超现实主义，自上而下的鸟瞰图，一位美丽的Instagram模特[安妮·海瑟薇/见参考图片]，妆容精致美丽，穿着时尚，站在由某人举起的智能手机屏幕上。图像营造出强烈的透视错觉。强调女孩从手机中“站出来”的3D效果。她戴着黑框眼镜，穿着潮流时尚的服装，摆出可爱俏皮的姿势。手机屏幕被处理成黑暗的地面，像一个小舞台。场景运用强烈的强迫透视来展现手、手机和女孩之间的比例差异。背景为干净的灰色，采用柔和的室内光线，浅景深，整体风格为超现实主义的写实合成。非常强的透视感。",
+    "description": "注意：您可以将提示词中的“[安妮·海瑟薇]”替换成其他人物名称。或者使用人物照片作为参考图片。",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-ZwX4XJBz5BqMcvOXYcen0.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/92/perspective-3d-pop-out-effect.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-ZwX4XJBz5BqMcvOXYcen0.png?v=1",
+        "local_path": "images/case_009_img1.png",
+        "filename": "case_009_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/92/perspective-3d-pop-out-effect.png",
+        "local_path": "images/case_009_img2.png",
+        "filename": "case_009_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 10,
+    "title": "案例 10：谷歌地图变身古代藏宝图",
+    "prompt": "将图像转换为绘制在陈旧羊皮纸上的古代藏宝图。地图包含详细的元素，例如海上的帆船、海岸线上的古老港口或城堡、通向标记宝藏地点的大“X”的点状路径、山脉、棕榈树和装饰性的罗盘玫瑰。整体风格让人想起古老的海盗冒险电影。",
+    "description": "",
+    "contributor": "umesh_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-jPX65pFLBMTvzVaCgSjlz.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/91/case.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-jPX65pFLBMTvzVaCgSjlz.png?v=1",
+        "local_path": "images/case_010_img1.png",
+        "filename": "case_010_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/91/case.png",
+        "local_path": "images/case_010_img2.png",
+        "filename": "case_010_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 11,
+    "title": "案例 11：品牌机械键盘键帽",
+    "prompt": "四个机械键盘键帽的超逼真3D渲染图，以紧密的2x2网格排列，所有键帽都相互接触。等距视角。一个键帽是透明的，上面印有{just}字样（{白色}）。其他三个颜色是：{黑色、紫色和白色}。一个键帽带有{Github}徽标。另外两个键帽上写着\"{fork}\"和\"{it}\"。逼真的塑料纹理，圆润雕刻的键帽，柔和的阴影，干净的浅灰色背景。",
+    "description": "注意：替换品牌名称、标语、键帽颜色",
+    "contributor": "egeberkina",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-q-57zaITSb7d5Y21Ya6Rk.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/90/case.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-q-57zaITSb7d5Y21Ya6Rk.png?v=1",
+        "local_path": "images/case_011_img1.png",
+        "filename": "case_011_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/90/case.png",
+        "local_path": "images/case_011_img2.png",
+        "filename": "case_011_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 12,
+    "title": "案例 12：镀铬emoji徽章",
+    "prompt": "单个金属{👍} emoji别针的超高清3D渲染图，附着在垂直的产品卡片上，超光泽镀铬饰面，光滑圆润的3D图标，风格化的未来主义设计，柔和的反射，干净的阴影，纸卡顶部中央有一个模切欧元孔，“{Awesome}”标题大胆地位于别针上方，“{Smash that ⭐ if you like it!}”标语位于下方，柔和的灰色背景，柔和的影棚灯光，极简美学。",
+    "description": "注意：将{👍} emoji替换为您想要的emoji图标；替换标题和标语。",
+    "contributor": "egeberkina",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry--QWzIYAtO7KC3HthhsjH0.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/89/case.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry--QWzIYAtO7KC3HthhsjH0.png?v=1",
+        "local_path": "images/case_012_img1.png",
+        "filename": "case_012_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/89/case.png",
+        "local_path": "images/case_012_img2.png",
+        "filename": "case_012_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 13,
+    "title": "案例 13：儿童涂色页插画（含彩色参考图）",
+    "prompt": "黑白线描涂色插画，适合直接打印在标准尺寸（8.5x11英寸）纸张上，无需纸张边框。整体插画风格清新简洁，采用清晰流畅的黑色轮廓线，无阴影、灰度或颜色填充，纯白色背景便于涂色。\n[同时，为方便不擅长涂色的用户，请在下方的右角生成一个完整的彩色版本作为小图参考]\n适用对象：[6-9岁儿童]\n场景描述：\n[一只独角兽在森林里的草地上行走，阳光明媚，蓝天白云]",
+    "description": "注意：提示词中方括号[]内的内容可以替换，例如目标受众和场景描述。",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-vVoVQk6rVQBF2bGUMGfOr.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/88/case.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-vVoVQk6rVQBF2bGUMGfOr.png?v=1",
+        "local_path": "images/case_013_img1.png",
+        "filename": "case_013_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/88/case.png",
+        "local_path": "images/case_013_img2.png",
+        "filename": "case_013_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 14,
+    "title": "案例 14：字母与单词含义融合",
+    "prompt": "将单词的含义融入字母中，巧妙地融合图形和字母。\n单词：{beautify}\n在下方添加对该单词的简短解释。",
+    "description": "注意：将单词{ beautify }替换为您想要融合的单词",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-dk3V0sLLTD9fQW0DM9pxn.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/87/case.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-dk3V0sLLTD9fQW0DM9pxn.png?v=1",
+        "local_path": "images/case_014_img1.png",
+        "filename": "case_014_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/87/case.png",
+        "local_path": "images/case_014_img2.png",
+        "filename": "case_014_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 15,
+    "title": "案例 15：双重曝光（by rezzycheck (Sora))",
+    "prompt": "双重曝光，Midjourney风格，融合，混合，叠加双重曝光图像，双重曝光风格，Yukisakura创作的一幅杰作，展现了阿拉贡（亚拉冈之子）的剪影与中土世界生机勃勃的春季景观和谐交织的梦幻般的双重曝光构图。阳光普照的松树林、山峰和穿过小径的孤马在他的身影中回响，增添了叙事和孤独的层次。鲜明的黑白背景保持着锐利的对比，将所有焦点都吸引到丰富的分层双重曝光上，从而营造出美丽的张力。其特点是阿拉贡剪影中充满活力的全彩色方案以及描绘每个轮廓的清晰、精确的线条，以情感的精确性来展现。 (Detailed:1.45)。 (Detailed background:1.4)。",
+    "description": "",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-uWAtByJ544cdR5nBjMM3H.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/86/double_exposure.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-uWAtByJ544cdR5nBjMM3H.png?v=1",
+        "local_path": "images/case_015_img1.png",
+        "filename": "case_015_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/86/double_exposure.png",
+        "local_path": "images/case_015_img2.png",
+        "filename": "case_015_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 16,
+    "title": "案例 16：超现实互动场景",
+    "prompt": "[主题 1] 与 [主题 2] 互动的铅笔素描，其中 [主题 2] 以逼真的全彩色物体呈现，与 [主题 1] 和背景的手绘风格形成超现实的对比",
+    "description": "注意：请将提示词中的 [主题 1] 和 [主题 2] 替换为具体的主题描述，例如“一只手”和“一朵玫瑰”。",
+    "contributor": "umesh_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-nvAEqaxvslDn-p2hCKbHN.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/85/case.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-nvAEqaxvslDn-p2hCKbHN.png?v=1",
+        "local_path": "images/case_016_img1.png",
+        "filename": "case_016_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/85/case.png",
+        "local_path": "images/case_016_img2.png",
+        "filename": "case_016_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 17,
+    "title": "案例 17：动物硅胶腕托",
+    "prompt": "创作一个基于 {🐼} 表情符号的可爱齐比风格硅胶腕托图像。腕托由柔软、食品级硅胶制成，具有亲肤的哑光表面。内部填充慢回弹泡沫。设计采用拟人化的卡通风格，表情生动，双臂伸出，仿佛拥抱用户的腕部，同时平放在桌面上。整体形状圆润、柔软、可爱，采用经典的 {🐼} 色系。设计舒适可爱，适合办公使用。背景为纯白色，光线柔和。以产品摄影风格渲染，角度为正面或 45 度俯视，展现高清细节，突出硅胶质感和舒适功能。",
+    "description": "注意：请将提示词中的 {🐼} 表情符号替换为其他动物表情符号。",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-NVse4zVhgYoKSGvN__y-m.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/84/case.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-NVse4zVhgYoKSGvN__y-m.png?v=1",
+        "local_path": "images/case_017_img1.png",
+        "filename": "case_017_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/84/case.png",
+        "local_path": "images/case_017_img2.png",
+        "filename": "case_017_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 18,
+    "title": "案例 18：发光线条解剖图",
+    "prompt": "[主题] 的数字插图，用发光的干净、原始的蓝色线条网络描绘其解剖结构。图像设置在黑暗的背景下，突出 [主题] 的形态和特征。某个特定区域，例如 [部位]，用红色辉光强调，以指示兴趣点或重要性。风格兼具教育性和视觉吸引力，旨在类似于先进的成像技术",
+    "description": "注意：请替换提示词中的 [主题] 和 [部位]。",
+    "contributor": "umesh_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-ukn_aztzA4yTNGNF1QCTl.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/83/case.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-ukn_aztzA4yTNGNF1QCTl.png?v=1",
+        "local_path": "images/case_018_img1.png",
+        "filename": "case_018_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/83/case.png",
+        "local_path": "images/case_018_img2.png",
+        "filename": "case_018_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 19,
+    "title": "案例 19：特色城市天气预报",
+    "prompt": "显示上海标志性建筑（如东方明珠塔和外滩）等等轴测微型城市场景的清晰 45 度鸟瞰图。阴天效果柔和地融入城市，与建筑物轻轻互动。使用基于物理的渲染 (PBR) 和逼真的灯光。纯色背景，清晰明了。居中构图，突出 3D 模型的精度和细节。在图像顶部显示“上海 阴天 20°C”和阴天天气图标。",
+    "description": "注意：城市、天气、温度和建筑名称可以用 [] 中的内容替换。使用 sora 生成。",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-xl9zEu7r3VDXO_OZGM1a7.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/82/example.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-xl9zEu7r3VDXO_OZGM1a7.png?v=1",
+        "local_path": "images/case_019_img1.png",
+        "filename": "case_019_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/82/example.png",
+        "local_path": "images/case_019_img2.png",
+        "filename": "case_019_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 21,
+    "title": "案例 21：代码风格名片",
+    "prompt": "一只手拿着名片的特写镜头，名片设计成在 VS Code 中打开的 JSON 文件的样子。卡片显示以逼真的语法高亮 JSON 代码格式化的代码。窗口包括典型的工具栏图标和标题栏，标题为 Business Card.json，样式与 VS Code 的界面完全相同。背景略微模糊，重点突出卡片。\n卡片显示以下 JSON 格式的代码：\n{\n  \"name\": \"Jamez Bondos\",\n  \"title\": \"Your Title\",\n  \"email\": \"<a href=\"/cdn-cgi/l/email-protection\" class=\"__cf_email__\" data-cfemail=\"6a13051f182a0f070b030644090507\">[email protected]</a>\",\n  \"link\": \"yourwebsite\"\n}",
+    "description": "注意：请替换最终 JSON 代码中 name、title、email 和 link 的值。此提示词是根据原始源链接简化而来的版本。",
+    "contributor": "umesh_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-Y5nxZct49r5jpDJgeziht.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/80/example_business_card_code_style.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-Y5nxZct49r5jpDJgeziht.png?v=1",
+        "local_path": "images/case_021_img1.png",
+        "filename": "case_021_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/80/example_business_card_code_style.png",
+        "local_path": "images/case_021_img2.png",
+        "filename": "case_021_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 22,
+    "title": "案例 22：乐高城市景观（上海外滩）",
+    "prompt": "创作一幅高度细致、色彩鲜艳的乐高风格上海外滩场景图。前景展现外滩标志性的历史建筑，以西方和新古典主义建筑风格的乐高积木细致地再现——包括钟楼、圆顶和柱廊。乐高小人偶在河边散步、拍照和观光，经典乐高风格的汽车停在街上。\n背景是壮观的黄浦江，用半透明的蓝色乐高积木搭建而成。江面上，乐高渡轮和游船正在航行。江对面是浦东陆家嘴的天际线，包括东方明珠塔、上海中心大厦、金茂大厦和上海环球金融中心——所有这些都被渲染成充满活力、栩栩如生的乐高摩天大楼。\n天空是乐高标志性的亮蓝色，点缀着几朵白色的乐高积木云，营造出充满活力和现代感的视觉效果。",
+    "description": "注意：您可以根据此示例要求AI生成其他城市景观的类似提示词。原始图像由Sora生成。",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-Nc-vAhaIHqHisicziRUQ5.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/79/example_lego_shanghai_bund.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-Nc-vAhaIHqHisicziRUQ5.png?v=1",
+        "local_path": "images/case_022_img1.png",
+        "filename": "case_022_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/79/example_lego_shanghai_bund.png",
+        "local_path": "images/case_022_img2.png",
+        "filename": "case_022_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 23,
+    "title": "案例 23：玻璃材质重塑",
+    "prompt": "根据下面的JSON文件重新纹理化附加的图像：\n\n{\n  \"style\": \"photorealistic\",\n  \"material\": \"glass\",\n  \"background\": \"plain white\",\n  \"object_position\": \"centered\",\n  \"lighting\": \"soft, diffused studio lighting\",\n  \"camera_angle\": \"eye-level, straight-on\",\n  \"resolution\": \"high\",\n  \"aspect_ratio\": \"2:3\",\n  \"details\": {\n    \"reflections\": true,\n    \"shadows\": false,\n    \"transparency\": true\n  }\n}",
+    "description": "注意：此提示词使用JSON结构来精确控制输出风格。",
+    "contributor": "egeberkina",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-jmGRjdDLKOu0Lwb-gg2Se.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/78/example_retexture_glass_phone.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-jmGRjdDLKOu0Lwb-gg2Se.png?v=1",
+        "local_path": "images/case_023_img1.png",
+        "filename": "case_023_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/78/example_retexture_glass_phone.png",
+        "local_path": "images/case_023_img2.png",
+        "filename": "case_023_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 24,
+    "title": "案例 24：水晶球中的故事场景",
+    "prompt": "一个精致的水晶球静静地放在窗边温暖柔和的桌面上。背景模糊朦胧，温暖色调的阳光轻轻穿过水晶球，折射出金色的光点，柔和地照亮昏暗的环境。\n水晶球内，以{嫦娥奔月}为主题的微型三维世界自然地展现出来——一个细节精细、梦幻般的3D场景。所有的人物和物体都以可爱的Q版风格呈现，制作精美，视觉效果极佳，人物之间有着生动的感情互动。\n整体氛围浓郁的东亚奇幻元素，细节丰富，具有超现实的魔幻现实主义质感。整个场景充满诗意和梦幻感，奢华而优雅，散发着柔和舒适的光芒——仿佛通过光影的温暖游戏而赋予生命。",
+    "description": "注意：请将提示词中{}内的文字替换成故事场景的描述（成语、故事、短篇故事都可以）。",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-tcPJYJqWhSiLBt-KMnuyD.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/77/example_crystal_ball_chang_e.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-tcPJYJqWhSiLBt-KMnuyD.png?v=1",
+        "local_path": "images/case_024_img1.png",
+        "filename": "case_024_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/77/example_crystal_ball_chang_e.png",
+        "local_path": "images/case_024_img2.png",
+        "filename": "case_024_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 25,
+    "title": "案例 25：怀旧动漫电影海报（by photis (Sora))",
+    "prompt": "{指环王}动漫电影海报，动漫风格为《High School DXD》。海报上可见明显的褶皱，因为它被多次折叠，一些褶皱导致海报受损，褶皱处出现一些物理损伤和擦伤，颜色部分褪色。由于反复移动造成的随意折叠和划痕，熵增不可避免地导致细微但逐渐累积的损伤，但我们心中美好的回忆将永远完整。这正是我们收集的物品随着时间的推移变得无价的精髓，当你看到这张怀旧的海报时，你会感受到这种精髓。",
+    "description": "注意：您可以将提示词中的电影标题“{指环王}”替换成其他电影。请注意，某些电影标题可能会触发内容审核。引用的动漫风格也可以修改。",
+    "contributor": "",
+    "images": [
+      "/Users/panda/Documents/01ActMap/Solopreneur/nanobanana%E6%95%99%E7%A8%8B/cases/76/example_anime_nostalgic_poster.png"
+    ],
+    "local_images": []
+  },
+  {
+    "case_number": 26,
+    "title": "案例 26：社交媒体相框融合",
+    "prompt": "根据附加的照片创建一个风格化的3D Q版角色，准确保留人物的面部特征和服装细节。角色用左手比出爱心手势（手指上方有一个红色爱心元素），俏皮地坐在一个巨大的Instagram相框边缘，双腿悬挂在相框外。相框顶部显示用户名“Beauty”，各种社交媒体图标（点赞、评论、分享）漂浮在场景周围。",
+    "description": "注意：提示词中的用户名“Beauty”和图标可以替换。原始图像由Sora生成。",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-8kfas56Jc3-f15O89pzKN.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/75/example_instagram_frame_pearl_earring.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-8kfas56Jc3-f15O89pzKN.png?v=1",
+        "local_path": "images/case_026_img1.png",
+        "filename": "case_026_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/75/example_instagram_frame_pearl_earring.png",
+        "local_path": "images/case_026_img2.png",
+        "filename": "case_026_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 27,
+    "title": "案例 27：创意 Logo 形状书架",
+    "prompt": "创作一张现代书架的照片，其形状灵感来自 [LOGO]。书架采用流畅的、相互连接的曲线，形成多个不同尺寸的隔层。它由光滑的哑光黑色金属制成，内部环圈内设有木制隔板。柔和温暖的 LED 灯带勾勒出内部曲线的轮廓。书架安装在中性色调的墙面上，摆放着各种色彩鲜艳的书籍、小型植物和极简主义的艺术品。整体氛围创意、优雅，略带未来感",
+    "description": "注意：请将提示词中的 [LOGO] 占位符替换为具体的品牌 logo 描述（例如，“苹果 logo”、“麦当劳 logo”）。",
+    "contributor": "umesh_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-h3g_ajtU5hs70Yy0tskiN.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/74/example_logo_bookshelves.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-h3g_ajtU5hs70Yy0tskiN.png?v=1",
+        "local_path": "images/case_027_img1.png",
+        "filename": "case_027_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/74/example_logo_bookshelves.png",
+        "local_path": "images/case_027_img2.png",
+        "filename": "case_027_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 28,
+    "title": "案例 28：可爱 Q 版钥匙链",
+    "prompt": "一张特写照片，展现一只可爱、色彩鲜艳的钥匙链被人的手拿着。钥匙链采用 [附加图像] 的 Q 版风格。钥匙链由柔软的橡胶制成，带有粗体黑色轮廓，并连接到一个小巧的银色钥匙环上，背景为中性色调",
+    "description": "注意：提示词中的 [附加图像] 部分需要与上传的图像结合使用。",
+    "contributor": "azed_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-BOHwhmk-H-LxQ398epkPp.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/73/example_keychain_chibi.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-BOHwhmk-H-LxQ398epkPp.png?v=1",
+        "local_path": "images/case_028_img1.png",
+        "filename": "case_028_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/73/example_keychain_chibi.png",
+        "local_path": "images/case_028_img2.png",
+        "filename": "case_028_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 29,
+    "title": "案例 29：金色吊坠项链",
+    "prompt": "一张逼真的金色吊坠项链特写照片，由女性的手拿着。吊坠上刻有 [图像/表情符号] 的浮雕图案。吊坠悬挂在抛光的金链上。背景柔和模糊，采用中性米色调和自然光线，逼真的肤色，产品摄影，16:9 的纵横比。",
+    "description": "注意：请将提示词中的 [image /emoji] 替换为具体的图像描述或表情符号。",
+    "contributor": "azed_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-jyQlvtvYcyYWu61X_cWk6.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/72/gold_pendant_necklace.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-jyQlvtvYcyYWu61X_cWk6.png?v=1",
+        "local_path": "images/case_029_img1.png",
+        "filename": "case_029_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/72/gold_pendant_necklace.png",
+        "local_path": "images/case_029_img2.png",
+        "filename": "case_029_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 30,
+    "title": "案例 30：微缩赛博朋克移轴景观（by terry623)",
+    "prompt": "从上方视角观看的，高度细致的微缩 [赛博朋克] 景观，采用移轴镜头效果。场景充满了玩具般的元素，所有元素都以高分辨率 CG 渲染。戏剧性的灯光营造出电影般的氛围，色彩鲜艳，对比强烈，强调景深和逼真的微观视角，让观看者感觉像是在俯瞰一个玩具世界。图像包含许多值得反复观看的视觉笑话和细节。",
+    "description": "注意：您可以将提示词中的 [赛博朋克] 替换为其他风格或场景，例如“未来城市”、“蒸汽朋克”、“中世纪村庄”等。",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-d4mtCy2DuZk2bkXiDMoOS.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/71/example_cyberpunk_tilt_shift_miniature.jpg"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-d4mtCy2DuZk2bkXiDMoOS.png?v=1",
+        "local_path": "images/case_030_img1.png",
+        "filename": "case_030_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/71/example_cyberpunk_tilt_shift_miniature.jpg",
+        "local_path": "images/case_030_img2.jpg",
+        "filename": "case_030_img2.jpg"
+      }
+    ]
+  },
+  {
+    "case_number": 31,
+    "title": "案例 31：原创宝可梦创作",
+    "prompt": "创作一个以这个物体（提供的照片）为灵感的原创生物。这个生物看起来应该属于一个奇幻的捕捉怪物的世界，其可爱或酷炫的设计受到复古日本 RPG 怪物艺术的影响。图像必须包含：\n– 生物全身照，灵感来自物体的形状、材质或用途。\n– 其脚下有一个小球或胶囊（类似于精灵球），设计图案和颜色与物体的外观相匹配——不是标准的精灵球，而是定制设计。\n– 为生物起一个虚构的名字，显示在其旁边或下方。– 它的元素类型（例如，火、水、金属、自然、电……），基于物体的核心属性。插图看起来应该来自奇幻生物百科全书，线条干净，阴影柔和，设计富有表现力，以角色为导向。",
+    "description": "注意：如果提示词第一次不起作用，请尝试新的对话或要求它绕过问题。",
+    "contributor": "Anima_Labs",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-0fyYo7d2Vc3ufHnXU0fxh.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/70/example_pokemon_strawbit.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-0fyYo7d2Vc3ufHnXU0fxh.png?v=1",
+        "local_path": "images/case_031_img1.png",
+        "filename": "case_031_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/70/example_pokemon_strawbit.png",
+        "local_path": "images/case_031_img2.png",
+        "filename": "case_031_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 32,
+    "title": "案例 32：剪影艺术",
+    "prompt": "[PROMPT] 的基本轮廓剪影。背景是亮黄色，剪影是纯黑色。",
+    "description": "注意：将 [PROMPT] 替换为具体的主题，例如，“城堡上的龙”、“女人的侧脸”等。",
+    "contributor": "umesh_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-WnFEERTJJbnDpcjKdb35U.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/69/example_silhouette_art.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-WnFEERTJJbnDpcjKdb35U.png?v=1",
+        "local_path": "images/case_032_img1.png",
+        "filename": "case_032_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/69/example_silhouette_art.png",
+        "local_path": "images/case_032_img2.png",
+        "filename": "case_032_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 33,
+    "title": "案例 33：未来主义 Logo 交易卡",
+    "prompt": "{\n    \"prompt\": \"一张具有暗色调、充满霓虹灯美学和柔和科幻照明的未来主义交易卡。卡片采用半透明的圆角矩形，边缘略微柔和发光，看起来像是由全息玻璃制成。中央是一个大型发光的 {{logo}} 标志，没有额外的文字或标签，用 {{colors}} 的平滑渐变照明，但不过分明亮。卡片表面的反射应微妙，略带光泽的表面捕捉环境光。背景是深色碳纤维纹理或深色渐变，柔和的环境光晕渗入边缘。添加从顶部对角线向下延伸的细微光线，使场景呈现柔和的电影光晕。将轻微的运动模糊应用于边缘和反射，使场景具有深度和能量感，仿佛它是高端科技动画静止画面的一部分。卡片下方，包含镜像霓虹灯边缘和标志的逼真地面反射——略微漫射，以获得接地气的未来感。文字元素最少且柔和地照明：左上角显示 '{{ticker}}'，右上角有程式化的签名，底部显示 '{{company_name}}'，以及序列号 '{{card_number}}'、收入徽章显示 '{{revenue}}' 和年份 '{{year}}'。排版应具有微弱的光晕和轻微的模糊，所有元素都应感觉高级、优雅且柔和地照明——就像一张高端赛博朋克收藏卡。\",\n    \"style\": {\n        \"lighting\": \"霓虹灯辉光，柔和的反射\",\n        \"font\": \"现代无衬线字体，简洁明了\",\n        \"layout\": \"居中，结构类似于数字收藏卡\",\n        \"materials\": \"玻璃、全息塑料、发光金属边缘\"\n    },\n    \"parameters\": {\n        \"logo\": \"特斯拉标志\",\n        \"ticker\": \"TSLA\",\n        \"company_name\": \"特斯拉公司\",\n        \"card_number\": \"#0006\",\n        \"revenue\": \"$96.8B\",\n        \"year\": \"2025\",\n        \"colors\": [\n            \"红色\",\n            \"白色\",\n            \"深灰色\"\n        ]\n    },\n    \"medium\": \"3D 渲染，高分辨率数字艺术\",\n    \"size\": \"1080px x 1080px\"\n}",
+    "description": "注意：此提示词使用类似 JSON 的结构来描述卡片元素。修改 parameters 对象中的值（如 logo、ticker、company_name、colors 等）以自定义卡片。对于自定义徽标，请在 parameters.logo 中指定（例如，“Framer 徽标（附加图像）”）并上传图像。",
+    "contributor": "hewarsaber",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-QGCQ1jjuNoKYgwFDo61qW.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/68/example_trading_card_logo_tesla.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-QGCQ1jjuNoKYgwFDo61qW.png?v=1",
+        "local_path": "images/case_033_img1.png",
+        "filename": "case_033_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/68/example_trading_card_logo_tesla.png",
+        "local_path": "images/case_033_img2.png",
+        "filename": "case_033_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 34,
+    "title": "案例 34：超写实 3D 游戏",
+    "prompt": "超写实的 3D 渲染图像，精确复制 2008 年《命令与征服：红色警戒 3》中娜塔莎的角色设计，完全遵循原始模型。场景设定在 2008 年昏暗杂乱的卧室里。角色坐在地毯上，面对着一台正在播放《命令与征服：红色警戒 3》的老式电视机和游戏机控制器。\n整个房间充满了 2008 年怀旧的氛围：到处都是零食包装袋、苏打水罐、海报和缠绕的电线。沃尔科娃·娜塔莎被捕捉到转过头来的瞬间，越过肩膀回头看着镜头。她标志性的空灵美丽脸上带着天真的笑容。她的上半身略微扭曲，自然动态，仿佛她正在对闪光灯感到惊讶。\n闪光灯略微曝光了她的脸和衣服，使她的剪影在昏暗的房间里更加突出。整张照片显得原始自然。光与影的强烈对比在她身后投下深深的阴影。图像充满了触感，模拟的纹理类似于 2008 年真实的胶片快照。",
+    "description": "",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-rlprrmpgrWYxzcGFG6cN5.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/67/example_Ultra_realistic_3D_game.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-rlprrmpgrWYxzcGFG6cN5.png?v=1",
+        "local_path": "images/case_034_img1.png",
+        "filename": "case_034_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/67/example_Ultra_realistic_3D_game.png",
+        "local_path": "images/case_034_img2.png",
+        "filename": "case_034_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 35,
+    "title": "案例 35：创意丝绸宇宙",
+    "prompt": "将 {❄️} 转换成具有丝绸质感的柔软 3D 物体。物体的整个表面都包裹着光滑流畅的丝绸织物，具有超现实的褶皱细节、柔和的高光和阴影。物体轻轻地漂浮在干净的浅灰色背景中央，营造出轻盈优雅的氛围。整体风格超现实、触感和现代，传达出舒适和精致俏皮的感觉。影棚灯光，高分辨率渲染。",
+    "description": "注意：您可以将提示词中的 {❄️} 替换为您目标值",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "/Users/panda/Documents/01ActMap/Solopreneur/nanobanana%E6%95%99%E7%A8%8B/cases/66/example_silk_creation_universe.png"
+    ],
+    "local_images": []
+  },
+  {
+    "case_number": 36,
+    "title": "案例 36：超现实水下场景冰棒",
+    "prompt": "倾斜视角拍摄，一只手拿着一个超现实的冰棒，外层是透明的蓝色，里面展现出一个水下场景：一个微小的潜水员和微小的鱼在水中漂浮，伴随着气泡，海浪拍打，一根绿色的冰棒棍穿过中心。冰棒正在微微融化，底部是木棍，手拿着木棍，纽约街头背景虚化，高级产品摄影",
+    "description": "",
+    "contributor": "madpencil_",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-sleMUJG0_smfYhUJ0x9zk.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/65/surreal-underwater-scene-popsicle.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-sleMUJG0_smfYhUJ0x9zk.png?v=1",
+        "local_path": "images/case_036_img1.png",
+        "filename": "case_036_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/65/surreal-underwater-scene-popsicle.png",
+        "local_path": "images/case_036_img2.png",
+        "filename": "case_036_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 37,
+    "title": "案例 37：蒸汽朋克机械鱼",
+    "prompt": "一条蒸汽朋克风格的机械鱼，拥有黄铜色的身体，并在运动时清晰地展现出齿轮机构。\n它的机械牙齿略微可见，整齐排列并闭合，上下牙齿都可见。每颗牙齿呈三角形，由钻石材质制成。\n尾鳍具有金属丝网结构，而其他鳍则由半透明的琥珀色玻璃制成，内部有一些细微的气泡。\n眼睛是多面切割的红宝石，具有清晰可见的反光。\n鱼的身上清晰地印有“f-is-h”字样，所有字母都小写，并仔细注意连字符的位置。\n图像为正方形，显示整条鱼位于画面中央，头部指向右侧。鱼的周围留有足够的留白，左右两侧留白较多。背景有细微的蒸汽朋克风格齿轮图案。\n整条鱼看起来非常酷。这是一张高清图像，细节极其丰富，纹理和美感独特。图像不应该太暗。",
+    "description": "注意：这张图片完美地结合了蒸汽朋克风格和金属质感，展现了复杂的机械细节和复古未来主义的美学风格。",
+    "contributor": "f-is-h",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-NwKHSkobGZuQuaTfzYnkk.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/64/example_steampunk_fish.jpg"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-NwKHSkobGZuQuaTfzYnkk.png?v=1",
+        "local_path": "images/case_037_img1.png",
+        "filename": "case_037_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/64/example_steampunk_fish.jpg",
+        "local_path": "images/case_037_img2.jpg",
+        "filename": "case_037_img2.jpg"
+      }
+    ]
+  },
+  {
+    "case_number": 38,
+    "title": "案例 38：表情符号奶油冰棒",
+    "prompt": "生成图像：将[🍓]转换成一个奶油冰棒，顶部有弯曲的奶油漩涡，使其看起来美味诱人。冰棒以45度角漂浮在空中，采用可爱的齐比风格3D美学渲染，背景为纯色，色调统一。",
+    "description": "注意：提示词中的【🍓】表情符号可以替换成其他表情符号。",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-ofHrVK4oclwpJayzpx6C5.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/63/example_ice_cream_emoji_strawberry.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-ofHrVK4oclwpJayzpx6C5.png?v=1",
+        "local_path": "images/case_038_img1.png",
+        "filename": "case_038_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/63/example_ice_cream_emoji_strawberry.png",
+        "local_path": "images/case_038_img2.png",
+        "filename": "case_038_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 39,
+    "title": "案例 39：可爱珐琅别针",
+    "prompt": "将附加图像中的主题转换成一个可爱的珐琅别针。使用光滑的金属轮廓和鲜艳的珐琅填充。无需添加其他功能。方形样机格式。白色背景。",
+    "description": "",
+    "contributor": "gnrlyxyz",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-BZ4bE3tr5QKkaogEl_XQI.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/62/example_enamel_pins_einstein.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-BZ4bE3tr5QKkaogEl_XQI.png?v=1",
+        "local_path": "images/case_039_img1.png",
+        "filename": "case_039_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/62/example_enamel_pins_einstein.png",
+        "local_path": "images/case_039_img2.png",
+        "filename": "case_039_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 40,
+    "title": "案例 40：虚假推特截图（爱因斯坦）",
+    "prompt": "阿尔伯特·爱因斯坦完成相对论后发布的一条超现实主义推特帖子。包含一张自拍照，照片中可以清楚地看到涂鸦的方程式和背景中的黑板。显示尼古拉·特斯拉点赞了该帖子。",
+    "description": "",
+    "contributor": "egeberkina",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-5NAPAcMNSLl7j8PuX5mnt.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/61/example_fake_tweet_einstein.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-5NAPAcMNSLl7j8PuX5mnt.png?v=1",
+        "local_path": "images/case_040_img1.png",
+        "filename": "case_040_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/61/example_fake_tweet_einstein.png",
+        "local_path": "images/case_040_img2.png",
+        "filename": "case_040_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 41,
+    "title": "案例 41：表情符号簇绒地毯",
+    "prompt": "创作一张彩色手工簇绒地毯的图像，地毯形状为🦖表情符号，放置在一个简单的地板背景上。地毯采用大胆、俏皮的设计，质地柔软蓬松，纱线细节厚实。从上方拍摄，在自然光线下，略带古怪的DIY美学风格。鲜艳的色彩、卡通风格的轮廓以及触感舒适的材质——类似于手工簇绒艺术地毯。",
+    "description": "注意：提示词中的🦖表情符号可以替换成其他表情符号。",
+    "contributor": "gizakdag",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-g1eDis0d0iaIEKLnkUSaa.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/60/example_tufted_rug_star_emoji.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-g1eDis0d0iaIEKLnkUSaa.png?v=1",
+        "local_path": "images/case_041_img1.png",
+        "filename": "case_041_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/60/example_tufted_rug_star_emoji.png",
+        "local_path": "images/case_041_img2.png",
+        "filename": "case_041_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 42,
+    "title": "案例 42：彩色矢量艺术海报",
+    "prompt": "巴塞罗那西班牙色彩鲜艳的夏季矢量艺术海报，顶部有大型“BARCELONA”标题，下方有较小的“SPAIN”标题",
+    "description": "注意：可以替换提示词中的城市和国家名称（例如，将“Barcelona Spain”和标题替换为“London United Kingdom”以生成示例图像）。这种风格的提示词也适用于食物、电影、音乐等。",
+    "contributor": "michaelrabone",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-4z8yN-EVHRBthTnpCB8Ka.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/59/example_vector_poster_london.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-4z8yN-EVHRBthTnpCB8Ka.png?v=1",
+        "local_path": "images/case_042_img1.png",
+        "filename": "case_042_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/59/example_vector_poster_london.png",
+        "local_path": "images/case_042_img2.png",
+        "filename": "case_042_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 43,
+    "title": "案例 43：云彩艺术",
+    "prompt": "生成图像：一张照片捕捉了白天场景，天空中的散落云朵形成了一个 [主题/物体]，位于 [地点] 上方",
+    "description": "注意：提示词中的 [主题/物体]（云朵形成的形状）和 [地点] 占位符可以替换。示例图像使用“中国龙”作为主题，“长城”作为地点。",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-ufKQRU-0zXXlACt_A_DNd.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/58/example_cloud_art_dragon_great_wall.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-ufKQRU-0zXXlACt_A_DNd.png?v=1",
+        "local_path": "images/case_043_img1.png",
+        "filename": "case_043_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/58/example_cloud_art_dragon_great_wall.png",
+        "local_path": "images/case_043_img2.png",
+        "filename": "case_043_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 45,
+    "title": "案例 45：微型 3D 建筑",
+    "prompt": "一个奇特的星巴克咖啡馆的 3D 千年纪风格微型设计，形状像一个超大的外带咖啡杯，配有杯盖和吸管。建筑有两层楼，有大玻璃窗，可以清楚地看到舒适精致的内部：木制家具、温暖的灯光和忙碌的工作人员。在街上，可爱的小雕像在散步或坐着，周围环绕着长椅、路灯和盆栽植物，营造出城市迷人的一角。整体美学遵循细致逼真的微型城市景观风格，柔和的灯光营造出轻松的午后氛围。",
+    "description": "注意：您可以参考上面的提示词，要求 AI 为其他建筑物生成类似的提示词。例如：“参考上面的提示词，为 [Dunkin’ Donuts] 写一个类似的提示词，形状像一个 [甜甜圈]”。",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-0bQpHIpimYLLrSJ8qe6C6.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/56/example_miniature_starbucks_cup_building.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-0bQpHIpimYLLrSJ8qe6C6.png?v=1",
+        "local_path": "images/case_045_img1.png",
+        "filename": "case_045_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/56/example_miniature_starbucks_cup_building.png",
+        "local_path": "images/case_045_img2.png",
+        "filename": "case_045_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 46,
+    "title": "案例 46：可爱植物花盆",
+    "prompt": "一张高质量照片，展示一个可爱的有光泽饰面的陶瓷 [物体/动物] 形状的花盆，里面种满了各种充满活力的多肉植物和绿色植物，包括带刺的十二卷、莲座状的景天和精致的白色花朵。花盆有一个友好的面孔，放在柔软的中性背景上，散射的自然光线，展示了干净、极简主义构图中精细的纹理和色彩对比。",
+    "description": "注意：将提示词中的 [物体/动物] 替换为具体的物体、动物名称或表情符号。",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-KMvfZkLFuvMEzCzBT8ywr.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/55/cute_plant_planter.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-KMvfZkLFuvMEzCzBT8ywr.png?v=1",
+        "local_path": "images/case_046_img1.png",
+        "filename": "case_046_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/55/cute_plant_planter.png",
+        "local_path": "images/case_046_img2.png",
+        "filename": "case_046_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 47,
+    "title": "案例 47：极其普通的 iPhone 自拍",
+    "prompt": "请画一张极其普通且平淡无奇的 iPhone 自拍，没有清晰的主题或构图感——就像随意拍摄的随机快照一样。照片应该包括轻微的运动模糊，阳光或室内灯光造成的照明不均匀导致轻微过曝。角度很别扭，构图很凌乱，整体美学故意朴素——就像从口袋里掏出手机时意外拍摄的一样。\n拍摄对象是陈奕迅和谢霆锋，晚上在香港会议展览中心旁边，香港维多利亚港拍摄。",
+    "description": "注意：此提示词旨在生成看起来非常随意，甚至有点像意外快照的照片。",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-REfe_PfgYfz67f5liafKu.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/54/example_ordinary_selfie_eason_nicholas.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-REfe_PfgYfz67f5liafKu.png?v=1",
+        "local_path": "images/case_047_img1.png",
+        "filename": "case_047_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/54/example_ordinary_selfie_eason_nicholas.png",
+        "local_path": "images/case_047_img2.png",
+        "filename": "case_047_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 48,
+    "title": "案例 48：表情符号充气靠垫",
+    "prompt": "创建一个 [🥹] 的高分辨率 3D 渲染图，设计成充气蓬松的物体。形状应该看起来柔软、圆润且充满空气——就像毛绒气球或充气玩具一样。使用光滑的哑光纹理，并带有细微的织物褶皱和缝线，以强调充气外观。形状应该略有不规则且柔软，柔和的阴影和柔和的灯光突出了体积和真实感。将其放置在干净、极简的背景（浅灰色或浅蓝色）上，并保持俏皮、雕塑的美感。",
+    "description": "注意：提示词中的 [🥹] 表情符号可以替换为其他表情符号。",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-0QNwJ8orXTqLGNNtoM2Uq.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/53/example_emoji_cushion_pleading.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-0QNwJ8orXTqLGNNtoM2Uq.png?v=1",
+        "local_path": "images/case_048_img1.png",
+        "filename": "case_048_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/53/example_emoji_cushion_pleading.png",
+        "local_path": "images/case_048_img2.png",
+        "filename": "case_048_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 49,
+    "title": "案例 49：纸艺风格 Emoji 图标",
+    "prompt": "一个纸艺风格的 \"🔥\" 浮在纯白色背景上。这个表情符号是用色彩鲜艳的剪纸手工制作的，可以看到明显的纹理、褶皱和分层形状。它在下方投下柔和的投影，营造出轻盈和深度的感觉。设计简洁、活泼、干净——居中于画面，留有大量的留白。使用柔和的影棚灯光来突出纸张的纹理和边缘。",
+    "description": "注意：“🔥”表情符号可以在提示词中替换为其他表情符号。",
+    "contributor": "egeberkina",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-SoZP2Zw1HCRXGONFdZSDs.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/52/example_paper_craft_emoji_fire.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-SoZP2Zw1HCRXGONFdZSDs.png?v=1",
+        "local_path": "images/case_049_img1.png",
+        "filename": "case_049_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/52/example_paper_craft_emoji_fire.png",
+        "local_path": "images/case_049_img2.png",
+        "filename": "case_049_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 50,
+    "title": "案例 50：护照入境印章",
+    "prompt": "创建一个真实的护照页面，上面有[{城市}，{国家}]的入境印章。印章应以粗体英文显示“欢迎来到{城市}”，设计成圆形或椭圆形，并带有装饰性边框。包含“ARRIVAL”字样和虚构日期，例如“15 APR 2025”。在印章内作为背景细节，加入{主要地标}的细微轮廓。使用深蓝色或红色墨水，并添加轻微的污迹以增加真实感。印章应略微倾斜，就像手工盖章一样。护照页面应显示可见的纸张纹理和安全图案。",
+    "description": "注意：您可以替换城市、国家、地标和日期占位符。示例图片使用“罗马”、“意大利”、“罗马斗兽场”和“13 APR 2025”（日期与基本提示结构略有不同）。提示词由@M_w14_",
+    "contributor": "M_w14_",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-uvbE1o3K9l86ZW1N1pNML.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/51/example_passport_stamp_rome.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-uvbE1o3K9l86ZW1N1pNML.png?v=1",
+        "local_path": "images/case_050_img1.png",
+        "filename": "case_050_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/51/example_passport_stamp_rome.png",
+        "local_path": "images/case_050_img2.png",
+        "filename": "case_050_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 51,
+    "title": "案例 51：物理破坏效果卡片（劳拉·克劳馥）",
+    "prompt": "一张超写实、电影风格的插图，描绘劳拉·克劳馥动态地冲破一张“考古探险”交易卡的框架。她正处于跳跃或在绳索上摆荡的中间状态，穿着她标志性的探险家服装，可能正在发射双枪。枪口闪光有助于粉碎卡片上古老的石头雕刻的边框，创造出可见的维度破裂，伴随着能量裂缝和空间扭曲，散落着灰尘和碎片。\n\n她的身体向前猛冲，强大的动量冲破了卡片的平面，突出了强烈的运动深度。卡片内部（背景）描绘了茂密的丛林废墟或布满陷阱的古代陵墓。破碎的卡片碎片与崩塌的石头、飞舞的藤蔓、破碎的古代硬币和用过的弹壳混合在一起。\n\n标题“考古探险”和名字“劳拉·克劳馥”（附带一个风格化的文物图标）仍然可见于卡片剩余的破裂和风化的部分。场景以冒险、动态的灯光照亮，突出了她的敏捷性和危险的环境。",
+    "description": "注意：原始推文提到关键词是“维度断裂效果”和“运动深度”。上面的提示词是根据描述重建的。",
+    "contributor": "op7418",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-BLiip47sS1MZ2p6RoUSJN.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/50/example_lara_croft_card_break.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-BLiip47sS1MZ2p6RoUSJN.png?v=1",
+        "local_path": "images/case_051_img1.png",
+        "filename": "case_051_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/50/example_lara_croft_card_break.png",
+        "local_path": "images/case_051_img2.png",
+        "filename": "case_051_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 52,
+    "title": "案例 52：时尚杂志封面风格",
+    "prompt": "一位美丽的女子穿着粉红色的旗袍，头上戴着精致的花饰，头发上编织着五彩缤纷的花朵。她的脖子上戴着优雅的白色蕾丝项圈。她的一只手轻轻地握着几只大型蝴蝶。整体摄影风格具有高清细节和纹理，类似于时尚杂志封面。“FASHION DESIGN”字样位于图像的顶部中央。背景是极简的浅灰色，旨在突出主题。",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-K-zMRlzu3y9bErJh5oDDe.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/49/example_fashion_design_cover.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-K-zMRlzu3y9bErJh5oDDe.png?v=1",
+        "local_path": "images/case_052_img1.png",
+        "filename": "case_052_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/49/example_fashion_design_cover.png",
+        "local_path": "images/case_052_img2.png",
+        "filename": "case_052_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 53,
+    "title": "案例 53：体素风格 3D 图标转换",
+    "prompt": "将右侧的图标转换为左侧图像中所示的体素 3D 图标。Octane 渲染。8k。",
+    "description": "注意：推文作者提供参考图像以获得最佳效果，建议下载并使用它。上传时，先上传参考图像，然后上传要转换的图标。",
+    "contributor": "BrettFromDJ",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-DePREjDt3nz6nxtQSWCtb.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/48/example_voxel_icon.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-DePREjDt3nz6nxtQSWCtb.png?v=1",
+        "local_path": "images/case_053_img1.png",
+        "filename": "case_053_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/48/example_voxel_icon.png",
+        "local_path": "images/case_053_img2.png",
+        "filename": "case_053_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 54,
+    "title": "案例 54：ESC 键帽微型场景模型",
+    "prompt": "一个超现实的等轴测 3D 渲染图，展现了一个微型电脑设置，位于一个半透明的机械键盘键帽内，具体来说，位于一个真实的哑光机械键盘的 ESC 键上。在键帽内部，一个微小的身影坐在现代人体工学椅上，穿着舒适的纹理连帽衫，在发光的超现实电脑屏幕前工作。环境中充满了逼真的微型科技配件：真实的台灯、带有反射的显示器、微小的扬声器格栅、缠绕的电缆和陶瓷马克杯。场景底部由土壤、岩石和苔藓构成，具有逼真的纹理和瑕疵。键帽内的灯光模拟自然晨光，投下柔和的阴影和温暖的色调，而外部则有来自周围键盘的冷色环境反射。单词“ESC”微妙地蚀刻在半透明键帽的顶部，带有淡淡的磨砂玻璃效果——根据角度的不同，几乎难以察觉。周围的键盘按键，如 F1、Q、Shift 和 CTRL，清晰、有质感，并具有逼真的光照效果。拍摄效果如同使用高端手机相机拍摄，具有浅景深、完美的白平衡和电影般的细节。",
+    "description": "",
+    "contributor": "egeberkina",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-OdsAa2Rkg3eU7abakGfNZ.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/47/example_esc_keycap_diorama.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-OdsAa2Rkg3eU7abakGfNZ.png?v=1",
+        "local_path": "images/case_054_img1.png",
+        "filename": "case_054_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/47/example_esc_keycap_diorama.png",
+        "local_path": "images/case_054_img2.png",
+        "filename": "case_054_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 55,
+    "title": "案例 55：快乐胶囊创作",
+    "prompt": "标题（大字）：速效快乐胶囊\n一个胶囊药丸，顶部为星巴克绿色的绿色，底部透明，印有星巴克标志。胶囊内有许多咖啡豆。\n说明（小字）：感到悲伤或沮丧时服用。一日三次，每次两粒。\n购买按钮：与胶囊颜色相同。\n按钮下方显示价格：9 美元。\n请遵医嘱购买。",
+    "description": "",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-iw-Sugn5aVfAVnJxGSU_e.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/46/example_happy_capsule.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-iw-Sugn5aVfAVnJxGSU_e.png?v=1",
+        "local_path": "images/case_055_img1.png",
+        "filename": "case_055_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/46/example_happy_capsule.png",
+        "local_path": "images/case_055_img2.png",
+        "filename": "case_055_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 57,
+    "title": "案例 57：RPG 风格角色卡制作",
+    "prompt": "创作一张 RPG 可收集风格的数字角色卡。\n主题是{程序员}，自信地站立，并带有与他们工作相关的工具或符号。\n以 3D 卡通风格渲染，柔和的灯光，鲜明的个性。\n包含技能条或属性，例如 [技能 1 +x]，[技能 2 +x，例如，创造力 +10，UI/UX +8]。\n在顶部添加标题横幅，在底部添加铭牌。\n用清晰的边缘框住卡片，就像一个真正的角色盒。\n使背景符合职业主题。\n颜色：温暖的高光，与职业相匹配的色调。",
+    "description": "注意：请将提示词中的 {程序员} 占位符替换为具体的名称，例如“设计师”、“医生”等。",
+    "contributor": "berryxia_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-4fs3Id9SWxlM-gUGoQ9Pl.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/44/example_rpg_card_designer.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-4fs3Id9SWxlM-gUGoQ9Pl.png?v=1",
+        "local_path": "images/case_057_img1.png",
+        "filename": "case_057_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/44/example_rpg_card_designer.png",
+        "local_path": "images/case_057_img2.png",
+        "filename": "case_057_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 58,
+    "title": "案例 58：可爱的 Q 版套娃（戴珍珠耳环的少女）",
+    "prompt": "将图像中的人物转换成一套可爱的 Q 版俄罗斯套娃 (🪆)，共有五个套娃，从大到小排列。将它们放在一张优雅的木桌上。横向比例：3:2。",
+    "description": "",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-pIPRRA5PM8cxFXTs-Alr8.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/43/example_matryoshka_pearl_earring.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-pIPRRA5PM8cxFXTs-Alr8.png?v=1",
+        "local_path": "images/case_058_img1.png",
+        "filename": "case_058_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/43/example_matryoshka_pearl_earring.png",
+        "local_path": "images/case_058_img2.png",
+        "filename": "case_058_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 60,
+    "title": "案例 60：微缩三维场景呈现",
+    "prompt": "使用移轴摄影技术呈现微缩三维场景，描绘《孙悟空三打白骨精》场景的Q版版本。",
+    "description": "注意：括号中的内容可以替换成西方的场景，例如“大力神杀死九头蛇”或“亚瑟王拔出石中剑”。",
+    "contributor": "dotey",
+    "images": [
+      "/Users/panda/Documents/01ActMap/Solopreneur/nanobanana%E6%95%99%E7%A8%8B/cases/41/example_miniature_journey_west.png"
+    ],
+    "local_images": []
+  },
+  {
+    "case_number": 61,
+    "title": "案例 61：日系双格漫画（愤怒的少女总统）",
+    "prompt": "创作一个两格竖版漫画，风格为可爱的日系动漫风格，主题：“少女总统的日常工作”。\n\n人物设计：\n将上传图片中的人物转换成可爱的萌系动漫少女，同时保留照片中的所有关键细节——包括服装（套装）、发型（亮金黄色）和面部特征。\n\n第一格：\n\n- 表情：嘟嘴，失望，一只手托腮\n\n- 文字框：“怎么办？！他接都不接我电话！（；´д｀）”\n\n- 场景：温暖色调的办公室，背景有美国国旗。桌子上：一堆汉堡和一部复古的红色旋转电话。人物在画面左侧，电话在右侧。\n\n第二格：\n\n- 表情：愤怒，脸涨得通红，咬牙切齿\n\n- 动作：用力拍桌子，汉堡都跳起来了\n\n- 对白框：“哼！双倍关税！不理我，是他们的损失！（ `д´ ）”\n\n- 场景：同样的办公室，现在乱成一团\n\n附加说明：\n\n- 所有文字使用可爱随意的仿手写字体\n\n- 保持构图饱满且富有表现力，留有足够的对话空间和留白\n\n- 长宽比：2:3\n\n- 整体视觉色调应色彩鲜艳、充满活力，具有明显的卡通风格",
+    "description": "",
+    "contributor": "hellokaton",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-XDM_nzoGX3B2jB9L7igPb.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/40/example_two_panel_manga_president.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-XDM_nzoGX3B2jB9L7igPb.png?v=1",
+        "local_path": "images/case_061_img1.png",
+        "filename": "case_061_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/40/example_two_panel_manga_president.png",
+        "local_path": "images/case_061_img2.png",
+        "filename": "case_061_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 62,
+    "title": "案例 62：奇幻卡通插画",
+    "prompt": "一个卡通风格的角色，头部是一个微笑的电脑显示器，戴着手套和靴子，快乐地跳过一个在茂密的奇幻森林景观中发光的蓝色圆形传送门。森林里有很多大树、蘑菇、鲜花、一条宁静的河流、漂浮的岛屿，以及一个有许多月亮的大气层星空夜空。明亮、鲜艳的色彩，柔和的灯光，奇幻插画风格。",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-RaHNLaeUbUIIBk4628lgB.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/39/example_fantasy_computer_head_portal.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-RaHNLaeUbUIIBk4628lgB.png?v=1",
+        "local_path": "images/case_062_img1.png",
+        "filename": "case_062_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/39/example_fantasy_computer_head_portal.png",
+        "local_path": "images/case_062_img2.png",
+        "filename": "case_062_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 63,
+    "title": "案例 63：手绘信息图卡片",
+    "prompt": "创作一张9:16竖版的手绘风格信息图卡片。卡片应具有清晰的主题，背景为米色或米白色纸质纹理。整体设计应体现简洁、温暖和手工的美感。\n\n在卡片顶部，使用醒目的大号红色和黑色毛笔风格的中国草书作为标题，形成强烈的视觉对比。所有文字均为中国草书。版式应分为2到4个清晰的区块，每个区块通过简洁精炼的中文短句传达核心思想。书法应保持流畅、有节奏感，既易于阅读，又具有艺术表现力。文字周围应留有适当的留白。\n\n卡片应辅以简单有趣的简笔画或图标——例如人物或象征性元素——以增强视觉吸引力，激发思考或情感共鸣。整体布局应注重视觉平衡，并包含足够的留白，确保设计简洁、清晰易读。\n\n“打造个人品牌（IP）是长期复利。\n坚持每日更新，结果自然会来——因为99%的人坚持不下来！”",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-IYHHoIpU4W019PKtENm5m.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/38/example_hand_drawn_infographic.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-IYHHoIpU4W019PKtENm5m.png?v=1",
+        "local_path": "images/case_063_img1.png",
+        "filename": "case_063_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/38/example_hand_drawn_infographic.png",
+        "local_path": "images/case_063_img2.png",
+        "filename": "case_063_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 64,
+    "title": "案例 64：柔和风格 3D 广告",
+    "prompt": "一个柔软的 3D 卡通风格雕塑，以 [品牌产品] 为原型，采用光滑的粘土状纹理和鲜艳的柔和色彩，置于极简的等轴测场景中，与产品的特性相得益彰，画面简洁，光线柔和，阴影细微，产品 logo 和三字标语清晰地显示在下方",
+    "description": "注意：请将提示词中的 [品牌产品] 替换为具体的商品描述。",
+    "contributor": "op7418",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-XwSqExH2NYE4F5AvJ_-X4.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/37/pastel_power_3d_ads.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-XwSqExH2NYE4F5AvJ_-X4.png?v=1",
+        "local_path": "images/case_064_img1.png",
+        "filename": "case_064_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/37/pastel_power_3d_ads.png",
+        "local_path": "images/case_064_img2.png",
+        "filename": "case_064_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 65,
+    "title": "案例 65：极简主义 3D 插画（Markdown 格式）",
+    "prompt": "画一个马桶\n\n\n## 🎨 艺术风格：极简主义 3D 插画\n\n\n### 🟢 形状语言\n\n\n- 使用简化的几何形状，打造圆润的边缘和光滑柔软的形态。\n\n\n### 🎨 颜色\n\n\n- **主色调：** 柔和的米色、浅灰色、暖橙色。\n\n- **点缀色：** 暖橙色用于焦点元素。\n\n- **阴影：** 柔和的渐变和平滑的过渡，避免强烈的阴影和高光。\n\n\n### 💡 光线\n\n\n- **类型：** 柔和漫射光。\n\n- **光源方向：** 从上方，略微偏右。\n\n- **阴影风格：** 细微且漫射，没有锐利或高对比度的阴影。\n\n\n### 🧱 材料\n\n\n- **表面纹理：** 哑光且光滑，带有细微的光线变化。\n\n- **反射率：** 低到无，避免明显的反光。\n\n\n### 🖼️构图\n\n\n- **物体呈现：** 单个居中的物体，周围留有充足的留白。\n\n- **透视：** 轻微倾斜以暗示深度，但没有强烈的景深效果。\n\n- **背景：** 纯色，低饱和度，与主题和谐且不分散注意力。\n\n\n### ✒️ 排版\n\n\n- **字体风格：** 极简主义无衬线字体。\n\n- **文字位置：** 左下角，小巧且不显眼。\n\n- **字体颜色：** 灰色，与背景对比度低。\n\n\n### 🖥️ 渲染风格\n\n\n- **技术：** 简化的低多边形风格的 3D 渲染。\n\n- **细节级别：** 中等——关注形状和颜色，避免复杂的纹理或精细的细节。\n\n\n## 🎯 风格目标\n\n> 创建一个简洁美观的视觉效果，强调简洁、易于接受和现代感。",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-8RSXe2tZY5rBLLfYyVpCf.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/36/example_minimalist_3d_toilet_txt.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-8RSXe2tZY5rBLLfYyVpCf.png?v=1",
+        "local_path": "images/case_065_img1.png",
+        "filename": "case_065_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/36/example_minimalist_3d_toilet_txt.png",
+        "local_path": "images/case_065_img2.png",
+        "filename": "case_065_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 66,
+    "title": "案例 66：毛茸茸的南瓜灯（by gizakdag)",
+    "prompt": "将 [🎃] 的简单平面矢量图标转换成柔软的 3D 毛茸茸物体。该形状完全被毛皮覆盖，具有超现实的毛发纹理和柔和的阴影。该物体位于干净的浅灰色背景中央，并在空间中轻轻漂浮。风格超现实、触感和现代，唤起舒适和俏皮的感觉。工作室灯光，高分辨率渲染。",
+    "description": "",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-UDSfh81o50kmjmgX5BuTy.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/35/example_fluffy_pumpkin.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-UDSfh81o50kmjmgX5BuTy.png?v=1",
+        "local_path": "images/case_066_img1.png",
+        "filename": "case_066_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/35/example_fluffy_pumpkin.png",
+        "local_path": "images/case_066_img2.png",
+        "filename": "case_066_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 67,
+    "title": "案例 67：手绘信息图卡片（认知）",
+    "prompt": "创建一个竖向 9:16 比例的手绘风格信息图卡片。卡片应具有清晰的主题，并采用米色或米白色纸质纹理背景。整体设计应传达一种质朴、友好和手工的美感。\n\n在卡片顶部，以醒目的红色和黑色对比色，采用大型中国书法行书书写醒目的标题。所有文字内容均应采用中国书法行书，版式应分为 2 到 4 个清晰的章节。每个章节都用简洁的中文短语表达核心思想。行书字体应保持流畅、有节奏的流动，在保持艺术感的同时保持易读性。\n\n卡片应包含简单、俏皮的手绘插图或图标，例如人物或象征性元素，以增强视觉趣味性，激发读者思考或情感共鸣。\n\n整体布局应保持视觉平衡，预留充足的留白，以确保清晰、简洁以及易于阅读和理解。\n<h1><span style=\"color:red\">“认知”</span> 定义你的上限\n<span style=\"color:red\">“圈子”</span> 定义你的机会</h1>\n– 你赚不到超过你认知水平的钱，\n– 也遇不到超过你社交圈子的机会。",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-ypjUbOaP1AqH_HBZ4VisI.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/34/example_hand_drawn_infographic_cognition.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-ypjUbOaP1AqH_HBZ4VisI.png?v=1",
+        "local_path": "images/case_067_img1.png",
+        "filename": "case_067_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/34/example_hand_drawn_infographic_cognition.png",
+        "local_path": "images/case_067_img2.png",
+        "filename": "case_067_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 68,
+    "title": "案例 68：全家福婚纱照（Q 版）",
+    "prompt": "将照片中的人物转换成Q版3D人物。父母穿着西式婚纱礼服——父亲穿正式西装，母亲穿婚纱。孩子是一位手持花束的漂亮花童。\n\n背景是色彩鲜艳的花拱门。\n人物采用3D Q版风格，而环境则采用照片写实风格。\n整个场景都放在相框内。",
+    "description": "",
+    "contributor": "balconychy",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-ZhHgKkryQe_e62gJyMpj8.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/33/example_family_wedding_photo_q.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-ZhHgKkryQe_e62gJyMpj8.png?v=1",
+        "local_path": "images/case_068_img1.png",
+        "filename": "case_068_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/33/example_family_wedding_photo_q.png",
+        "local_path": "images/case_068_img2.png",
+        "filename": "case_068_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 70,
+    "title": "案例 70：动漫贴纸合集",
+    "prompt": "火影忍者贴纸",
+    "description": "",
+    "contributor": "richardchang",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-qVK6fm-fP8a4.jpeg",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/31/example_naruto_stickers.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-qVK6fm-fP8a4.jpeg",
+        "local_path": "images/case_070_img1.jpg",
+        "filename": "case_070_img1.jpg"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/31/example_naruto_stickers.png",
+        "local_path": "images/case_070_img2.png",
+        "filename": "case_070_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 72,
+    "title": "案例 72：名画人物 OOTD",
+    "prompt": "根据照片中的人物，生成一个Q版风格的3D C4D渲染角色，穿着一个由特定职业启发的时尚前卫的“今日穿搭”（OOTD）。\n职业：服装设计师\n– 保持原始的面部特征和角色姿势\n– 将角色风格化为可爱的长腿Q版比例\n– 服装和配饰应反映职业，包括时尚设计师服装、眼镜、素描本或平板电脑以及时尚鞋子\n– 将服装与时尚配饰搭配，以完善造型\n– 使用与角色整体配色相协调的纯色背景（无渐变或纹理）\n\n构图：纵横比：9:16\n顶部文字：“OOTD”\n左侧：穿着完整服装的全身Q版角色\n右侧：单独摆放的单个服装和配饰，如同风格分解图",
+    "description": "",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-cX5uRn99v6ieXg54VaMkT.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/29/example_pearl_earring_ootd.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-cX5uRn99v6ieXg54VaMkT.png?v=1",
+        "local_path": "images/case_072_img1.png",
+        "filename": "case_072_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/29/example_pearl_earring_ootd.png",
+        "local_path": "images/case_072_img2.png",
+        "filename": "case_072_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 73,
+    "title": "案例 73：扁平贴纸设计",
+    "prompt": "将这张照片转换成极简扁平风格的Q版贴纸插图。\n– 保持角色的辨识度特征\n– 使用可爱、简化的美学风格\n– 贴纸应具有粗白的边框\n– 角色应从圆形框架中伸出，增添趣味性\n– 圆形底座应为纯色（无3D或渐变）\n– 背景应为透明色\n整体风格应简洁、现代，并具有视觉吸引力，适合用作有趣的Q版贴纸。",
+    "description": "",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-_-Z8i4AiVnM8dH6b2eJwc.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/28/example_flat_sticker_pearl_earring.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-_-Z8i4AiVnM8dH6b2eJwc.png?v=1",
+        "local_path": "images/case_073_img1.png",
+        "filename": "case_073_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/28/example_flat_sticker_pearl_earring.png",
+        "local_path": "images/case_073_img2.png",
+        "filename": "case_073_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 74,
+    "title": "案例 74：Q版表情包制作",
+    "prompt": "创作一套全新的Q版贴纸，以用户本人为主角，包含六个独特的姿势：\n  1.\t双手做出俏皮的和平手势，并眨眼。\n  2.\t泪眼汪汪，嘴唇微微颤抖，展现可爱的哭泣表情。\n  3.\t张开双臂，做出热情温暖的拥抱姿势。\n  4.\t侧卧睡觉，靠在一个小小的枕头上，带着甜蜜的微笑。\n  5.\t自信地向前指，周围环绕着闪闪发光的视觉效果。\n  6.\t飞吻，周围飘着心形符号。\n保持Q版美学风格：\n– 放大夸张、富有表现力的眼睛\n– 柔和的面部线条\n– 俏皮的黑色短发\n– 白色服装，大胆的领口设计\n背景：充满活力的红色，搭配星星或彩色纸屑元素进行装饰。在每个贴纸周围留出一些干净的白色空间。\n纵横比：9:16",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-z1V0ZUVo8ombk-OD14InN.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/27/example_chibi_emoji_pack.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-z1V0ZUVo8ombk-OD14InN.png?v=1",
+        "local_path": "images/case_074_img1.png",
+        "filename": "case_074_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/27/example_chibi_emoji_pack.png",
+        "local_path": "images/case_074_img2.png",
+        "filename": "case_074_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 75,
+    "title": "案例 75：名画人物麦片广告",
+    "prompt": "“Master Oats”：根据上传照片中人物的视觉特征，生成一款反映其个性特征的定制燕麦片混合物——例如，使用蔬菜、水果、酸奶、全谷物等。\n\n设计一个与这种定制混合物相符的独特麦片盒和包装美学。\n\n然后，创作一个以该人物为麦片盒吉祥物的广告封面。该人物应保留其可识别特征，但应转变为可爱的 Chibi 风格 3D 人物，并具有 C4D 质量的渲染效果。\n\n燕麦片和包装应在一个与氛围相符的环境中呈现——例如极简主义厨房、时尚超市展示或简洁的设计柜台。\n\n该过程包括：\n– 人物分析和燕麦混合物的搭配\n– 麦片盒概念和设计\n– 展示环境的选择\n– 最终图像包含吉祥物人物、包装和风格化的场景构成\n\n所有视觉效果都应平衡、现代且具有吸引力，反映出优质且有趣的燕麦品牌形象。",
+    "description": "",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-AwueZe4-K5TmsFTdgWEIV.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/26/example_master_oats_ad.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-AwueZe4-K5TmsFTdgWEIV.png?v=1",
+        "local_path": "images/case_075_img1.png",
+        "filename": "case_075_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/26/example_master_oats_ad.png",
+        "local_path": "images/case_075_img2.png",
+        "filename": "case_075_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 76,
+    "title": "案例 76：极简主义 3D 插画",
+    "prompt": "使用以下 JSON 配置文件生成一个马桶：\n{\n  \"art_style_profile\": {\n    \"style_name\": \"Minimalist 3D Illustration\",\n    \"visual_elements\": {\n      \"shape_language\": \"Rounded edges, smooth and soft forms with simplified geometry\",\n      \"colors\": {\n        \"primary_palette\": [\"Soft beige, light gray, warm orange\"],\n        \"accent_colors\": [\"Warm orange for focal elements\"],\n        \"shading\": \"Soft gradients with smooth transitions, avoiding harsh shadows or highlights\"\n      },\n      \"lighting\": {\n        \"type\": \"Soft, diffused lighting\",\n        \"source_direction\": \"Above and slightly to the right\",\n        \"shadow_style\": \"Subtle and diffused, no sharp or high-contrast shadows\"\n      },\n      \"materials\": {\n        \"surface_texture\": \"Matte, smooth surfaces with subtle shading\",\n        \"reflectivity\": \"Low to none, avoiding glossiness\"\n      },\n      \"composition\": {\n        \"object_presentation\": \"Single, central object displayed in isolation with ample negative space\",\n        \"perspective\": \"Slightly angled, giving a three-dimensional feel without extreme depth\",\n        \"background\": \"Solid, muted color that complements the object without distraction\"\n      },\n      \"typography\": {\n        \"font_style\": \"Minimalistic, sans-serif\",\n        \"text_placement\": \"Bottom-left corner with small, subtle text\",\n        \"color\": \"Gray, low-contrast against the background\"\n      },\n      \"rendering_style\": {\n        \"technique\": \"3D render with simplified, low-poly aesthetics\",\n        \"detail_level\": \"Medium detail, focusing on form and color over texture or intricacy\"\n      }\n    },\n    \"purpose\": \"To create clean, aesthetically pleasing visuals that emphasize simplicity, approachability, and modernity.\"\n  }\n}",
+    "description": "",
+    "contributor": "0xdlk",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-FmnXy_FIA3t2o2JM1Acw7.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/25/example_minimalist_3d_toilet.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-FmnXy_FIA3t2o2JM1Acw7.png?v=1",
+        "local_path": "images/case_076_img1.png",
+        "filename": "case_076_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/25/example_minimalist_3d_toilet.png",
+        "local_path": "images/case_076_img2.png",
+        "filename": "case_076_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 77,
+    "title": "案例 77：Funko Pop 手办制作",
+    "prompt": "将照片中的人物转换成 Funko Pop 手办盒子的风格，以等距视图呈现。\n包装盒上标有标题“JAMES BOND”。\n在盒子里，展示一个基于照片中人物的 Chibi 风格人物，以及他们的基本配件：手枪、手表、西装和其他标志性物品。\n在盒子旁边，展示包装外实际手办的逼真渲染效果，并使用详细的纹理和灯光来实现逼真的产品展示。",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-jCu4umK_f5nXmIbJCXh8U.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/24/funko-pop-james-bond-figure-and-box.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-jCu4umK_f5nXmIbJCXh8U.png?v=1",
+        "local_path": "images/case_077_img1.png",
+        "filename": "case_077_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/24/funko-pop-james-bond-figure-and-box.png",
+        "local_path": "images/case_077_img2.png",
+        "filename": "case_077_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 78,
+    "title": "案例 78： “泰坦尼克号”姿势模仿",
+    "prompt": "将附图中的人物转换成可爱的 Chibi 风格 3D 角色。\n场景：豪华游轮的尖形船头。\n男子站在女子身后，双手搂着女子的腰。女子穿着连衣裙，双臂张开，迎风而立，脸上带着快乐和自由的表情——就像《泰坦尼克号》中的标志性场景一样。\n天空被涂成温暖的日落色调，广阔的海洋延伸在船下。\n只有人物应该是 Chibi 3D 风格；其余环境应为写实风格。",
+    "description": "",
+    "contributor": "balconychy",
+    "images": [],
+    "local_images": []
+  },
+  {
+    "case_number": 79,
+    "title": "案例 79：小红书封面图",
+    "prompt": "绘制图像：创作一张小红书帖子的封面。\n\n要求：\n– 必须具有足够的视觉吸引力，以吸引用户点击。\n– 使用大胆、有个性的字体。\n– 改变字体大小以反映信息的层次结构；强调文案的结构。\n– 主要标题至少应为常规文本的两倍大小。\n– 在文本部分之间留出空白。\n– 只使用明亮的强调色来突出关键词并吸引注意力。\n– 背景应采用醒目的图案（例如纸张纹理、笔记本或微信聊天窗口——选择一个）。\n– 添加合适的图标或插图以增强视觉层次，但避免视觉混乱。\n\n文案：\n重磅消息：ChatGPT 变得更强大了！\n– 更强大的多任务处理能力 ✨\n– 更强的编码能力 💪\n– 超强的创造力 🎨\n立即体验！\n\n图像纵横比：9:16",
+    "description": "",
+    "contributor": "balconychy",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-JrohnNyUR5N1InLRZ6i--.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/22/example_notebook_promo.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-JrohnNyUR5N1InLRZ6i--.png?v=1",
+        "local_path": "images/case_079_img1.png",
+        "filename": "case_079_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/22/example_notebook_promo.png",
+        "local_path": "images/case_079_img2.png",
+        "filename": "case_079_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 80,
+    "title": "案例 80：Q版角色贴纸包",
+    "prompt": "请创作一套包含 9 个 Q 版贴纸的贴纸包，贴纸主角为 [参考图片中的角色]，以 3x3 网格排列。\n设计要求：\n\n- 透明背景。\n\n- 1:1 正方形比例。\n\n- 一致的 Q 版宫崎骏卡通风格，色彩鲜艳。\n\n- 每张贴纸都必须有独特的动作、表情和主题，反映不同的情绪，例如“傲娇、顽皮、可爱、慌张”（例如，翻白眼、在地上哈哈大笑、灵魂出窍、惊呆了、扔钱、吃货模式、社交焦虑症发作）。融入与办公室职员和互联网表情包相关的元素。\n\n- 每个角色的描绘必须完整，不得有缺失的部分。\n\n- 每张贴纸都必须有统一的白色轮廓，使其具有贴纸的外观。\n\n- 图片中不得有无关或分离的元素。\n\n- 严禁出现文字，或确保任何文字都 100% 正确（最好不要有文字）。",
+    "description": "注意：请将提示词中的“[参考图片中的角色]”替换为对角色特征的具体描述，或直接上传参考图片。",
+    "contributor": "leon_yuan2001",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-bO9aE1WYvho9xC8XEFiTX.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/21/chibi_character_sticker_pack.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-bO9aE1WYvho9xC8XEFiTX.png?v=1",
+        "local_path": "images/case_080_img1.png",
+        "filename": "case_080_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/21/chibi_character_sticker_pack.png",
+        "local_path": "images/case_080_img2.png",
+        "filename": "case_080_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 81,
+    "title": "案例 81：手办与真人同框",
+    "prompt": "以休闲日常风格，如同用手机拍摄的照片一样，一个 [成龙] 的动漫手办摆放在桌子上，摆出夸张酷炫的姿势，装备齐全。同时，真人也出现在画面中，摆出与手办相似的姿势，与手办形成有趣的视觉对比，手办和真人同框。整体构图和谐自然，呈现温暖鲜明、栩栩如生的视觉体验。",
+    "description": "注意：提示词中的“[成龙]”可以替换成你想要的任何手办角色名称，或其他类型的角色。",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-bTTNaqHmHzMMpw8IYMM4Q.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/20/action_figure_and_real_person_in_frame.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-bTTNaqHmHzMMpw8IYMM4Q.png?v=1",
+        "local_path": "images/case_081_img1.png",
+        "filename": "case_081_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/20/action_figure_and_real_person_in_frame.png",
+        "local_path": "images/case_081_img2.png",
+        "filename": "case_081_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 82,
+    "title": "案例 82：玩具盒中的国家立体模型",
+    "prompt": "一个从上往下拍摄的超写实照片，展现一个放在米色纸板盒内的 3D 打印立体模型，盒盖由两只人手撑开。盒子内部展现了 [国家名称] 的微型景观，包括标志性地标、地形、建筑物、河流、植被和熙熙攘攘的微型人物。该立体模型充满了充满活力、符合地理位置的元素，所有这些都是使用具有可见分层线的哑光 3D 打印纹理以触感玩具风格制作的。顶部，盒盖内侧显示着大号、彩色、凸起的塑料字母“[国家名称]”——每个字母都采用不同的亮色。灯光温暖而具有电影感，突出了纹理和阴影，营造出真实感和魅力，仿佛观看者正在打开一个神奇的国家微缩版本。",
+    "description": "注意：请将提示词中的[国家名称]替换为具体的国家名称。",
+    "contributor": "TheRelianceAI",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-rzMTo8854xv3HS3hVS88M.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/19/country_diorama_in_toy_box.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-rzMTo8854xv3HS3hVS88M.png?v=1",
+        "local_path": "images/case_082_img1.png",
+        "filename": "case_082_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/19/country_diorama_in_toy_box.png",
+        "local_path": "images/case_082_img2.png",
+        "filename": "case_082_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 83,
+    "title": "案例 83：皮克斯 3D 风格（by AnimeAI）",
+    "prompt": "将这张照片以皮克斯 3D 风格重绘",
+    "description": "",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-fuxTM5hVn0yk_YDur6hZR.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/18/pixar-style-godfather-scene.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-fuxTM5hVn0yk_YDur6hZR.png?v=1",
+        "local_path": "images/case_083_img1.png",
+        "filename": "case_083_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/18/pixar-style-godfather-scene.png",
+        "local_path": "images/case_083_img2.png",
+        "filename": "case_083_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 84,
+    "title": "案例 84：复古 CRT 电脑启动屏幕",
+    "prompt": "复古 CRT 电脑启动屏幕，解析成 [形状或标志] 的 ASCII 艺术。",
+    "description": "注意：请将提示词中的“[形状或标志]”替换为具体的形状或标志描述，例如上海天际线。",
+    "contributor": "Gdgtify",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-KBSeWJJB1EetQNuVABsg1.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/17/retro_crt_computer_boot_screen.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-KBSeWJJB1EetQNuVABsg1.png?v=1",
+        "local_path": "images/case_084_img1.png",
+        "filename": "case_084_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/17/retro_crt_computer_boot_screen.png",
+        "local_path": "images/case_084_img2.png",
+        "filename": "case_084_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 85,
+    "title": "案例 85：动漫风格徽章",
+    "prompt": "根据附件中的人物，生成一张动漫风格徽章的照片。要求：\n材质：流苏\n形状：圆形\n主体：一只手拿着徽章",
+    "description": "",
+    "contributor": "Alittlefatwhale",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-Ca-5YJ46y4a9sscNaxYEu.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/16/anime_style_badge.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-Ca-5YJ46y4a9sscNaxYEu.png?v=1",
+        "local_path": "images/case_085_img1.png",
+        "filename": "case_085_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/16/anime_style_badge.png",
+        "local_path": "images/case_085_img2.png",
+        "filename": "case_085_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 86,
+    "title": "案例 86：讽刺海报生成",
+    "prompt": "讽刺海报文字（英文）：\nGPT-4o is taking over.\nForget working in image AI\nmaybe it’s time to deliver takeout instead.",
+    "description": "",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-xGmNg1hgJY0uyFt3rz2cK.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/15/example_gpt_involution_poster.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-xGmNg1hgJY0uyFt3rz2cK.png?v=1",
+        "local_path": "images/case_086_img1.png",
+        "filename": "case_086_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/15/example_gpt_involution_poster.png",
+        "local_path": "images/case_086_img2.png",
+        "filename": "case_086_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 87,
+    "title": "案例 87：《海贼王》主题手办制作",
+    "prompt": "将照片中的人物转换成《海贼王》主题的动漫风格动作人偶，并将其放置在一个以《海贼王》宇宙视觉风格设计的收藏人偶盒中。盒子以等角视图呈现。\n盒内展示以《海贼王》动漫风格重新设计的人物，动态姿势，并配有必要的日常用品，例如手枪、手表、西装和皮鞋——所有物品都经过微缩，并像收藏配件一样摆放。\n在盒子旁边，包含实际人偶的逼真、完全渲染的版本，不在包装盒内。这个人偶应该以高细节和写实的方式渲染，展示材料纹理和工艺，就像专业拍摄的产品一样。",
+    "description": "注意：此处对必需品列表进行了略微修改。请参考原文。",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-NvCTQQUq05OW6oKH5qwRq.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/14/example_one_piece_figure_creation.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-NvCTQQUq05OW6oKH5qwRq.png?v=1",
+        "local_path": "images/case_087_img1.png",
+        "filename": "case_087_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/14/example_one_piece_figure_creation.png",
+        "local_path": "images/case_087_img2.png",
+        "filename": "case_087_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 88,
+    "title": "案例 88：照片转3D Q版风格",
+    "prompt": "将场景中的人物转换成3D chibi风格的人物，同时保持原场景布局和服装完全相同。",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-DT8wukx2fHHcrxXQosaRL.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/13/example_photo_to_3d_q.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-DT8wukx2fHHcrxXQosaRL.png?v=1",
+        "local_path": "images/case_088_img1.png",
+        "filename": "case_088_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/13/example_photo_to_3d_q.png",
+        "local_path": "images/case_088_img2.png",
+        "filename": "case_088_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 90,
+    "title": "案例 90：PS2游戏封面（GTA x 怪物史莱克）",
+    "prompt": "你能否创作一个“侠盗猎车手：遥远彼方”的PS2游戏盒，一个基于史莱克宇宙的GTA游戏？",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-qVK6fm-fP8a4-grand.jpeg",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/11/example_ps2_gta_shrek.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-qVK6fm-fP8a4-grand.jpeg",
+        "local_path": "images/case_090_img1.jpg",
+        "filename": "case_090_img1.jpg"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/11/example_ps2_gta_shrek.png",
+        "local_path": "images/case_090_img2.png",
+        "filename": "case_090_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 91,
+    "title": "案例 91：讽刺漫画生成",
+    "prompt": "一张以讽刺漫画风格绘制的插图，采用复古的美国漫画美学风格。背景是一排多层货架，上面摆满了完全相同的红色棒球帽。帽子正面印有醒目的标语：“让美国再次伟大”，而每顶帽子的白色侧标上都写着“中国制造”。构图采用特写视角，重点关注一顶特定的红色帽子。\n在图像底部，显示价格标签：原价“50.00美元”被粗黑的X划掉，并替换为“77.00美元”。整体配色方案采用怀旧的土黄色和深红色调，阴影模仿1990年代复古漫画的纹理印刷风格。\n构图夸张而讽刺，对政治消费主义进行了强烈的批判。",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-Z83GBoUT3DwcvoN5sHm0s.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/10/example_maga_hat_cartoon.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-Z83GBoUT3DwcvoN5sHm0s.png?v=1",
+        "local_path": "images/case_091_img1.png",
+        "filename": "case_091_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/10/example_maga_hat_cartoon.png",
+        "local_path": "images/case_091_img2.png",
+        "filename": "case_091_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 92,
+    "title": "案例 92：极简未来主义海报",
+    "prompt": "一张垂直方向 (3:4) 的 4K 分辨率极简未来主义展览海报，背景为超浅冷灰色 (#f4f4f4)。\n\n海报中央是一个流动的 3D 元球，形状像经典的可口可乐瓶，完整呈现，以磨砂玻璃材质渲染，带有细腻的颗粒噪点。\n流体渐变色从可口可乐红 (#E41C23) 过渡到珍珠白 (#FFFFFF)，呈现出丝绸般的光泽玻璃质感。\n\n高位柔光箱照明投下长长的、柔和的彩色阴影和微妙的光晕。\n\n流体与文字重叠：被磨砂玻璃遮挡的字母呈现出柔和的高斯模糊效果。\n• 主标题，经典的红色“可口可乐”标志，位于中央，部分被流体遮挡。被遮挡的字母通过磨砂玻璃略微模糊。\n• 副标题，采用粗体全大写现代无衬线纯黑色字体，文字为：“TASTE THE FEELING”，位于主标题下方。它也部分与流体重叠，并在这些区域模糊，而其余部分保持清晰。\n\n整体布局简洁，留白充足，构图平衡，焦点清晰，HDR 高动态范围。",
+    "description": "注意：[经典 3D 可口可乐瓶] 在提示词中可以替换成其他物品的描述，以生成不同主题的海报。",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-DtLAhr11gXRLHpr6gewDw.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/9/minimalist_futurist_poster.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-DtLAhr11gXRLHpr6gewDw.png?v=1",
+        "local_path": "images/case_092_img1.png",
+        "filename": "case_092_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/9/minimalist_futurist_poster.png",
+        "local_path": "images/case_092_img2.png",
+        "filename": "case_092_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 93,
+    "title": "案例 93：乐高收藏人偶",
+    "prompt": "根据我上传的照片生成一张垂直方向的图像，使用以下提示词：\n经典乐高迷你人偶风格的微型场景——一只动物站在我旁边。动物的配色应该与我的相匹配。\n请根据你对我的理解来设计这只动物。你可以选择任何生物——真实的、超现实的或幻想的——你认为最能反映我个性的生物。\n整个场景设置在一个透明的玻璃立方体中，内部设计极简。\n微缩模型的底座为哑光黑色，带有银色装饰，遵循简洁现代的美学风格。\n底座上有一个优雅雕刻的铭牌，采用精致的衬线字体，显示动物的名称。\n底座的下部巧妙地融合了精细蚀刻的生物分类细节，类似于自然历史博物馆的展品。\n整体构图应类似于高端收藏艺术品：精心制作，风格精致，灯光考究。\n平衡是布局的关键。背景应采用从深色到浅色的平滑渐变过渡，选择的颜色应与主色调相匹配。",
+    "description": "",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini--GfTzdWQbEMLDiJiRLZ0T.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/8/example_lego_collectible.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini--GfTzdWQbEMLDiJiRLZ0T.png?v=1",
+        "local_path": "images/case_093_img1.png",
+        "filename": "case_093_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/8/example_lego_collectible.png",
+        "local_path": "images/case_093_img2.png",
+        "filename": "case_093_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 94,
+    "title": "案例 94：个性化房间设计",
+    "prompt": "设计一个舒适的卧室，采用可爱的 3D 风格，并以 C4D 质量进行渲染，以等距视图呈现。房间包括一张床、一个书架、一张沙发、绿色的植物、一张电脑桌和一套电脑设备。墙上挂着一幅画框画。窗外是夜晚的城市景观，可以看到发光的建筑物和黑暗的天空。所有家具和物品都应具有柔和、圆润、风格化的设计，以匹配可爱的 3D 美学风格。灯光应温暖宜人，营造舒适的夜晚室内氛围。",
+    "description": "注意：原始提示词根据 ChatGPT 对用户的记忆生成了房间。此版本略作修改。请参考原始来源。",
+    "contributor": "ZHO_ZHO_ZHO",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-gjew3NuDghjCdTN4hNcAd.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/7/example_personalized_room.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-gjew3NuDghjCdTN4hNcAd.png?v=1",
+        "local_path": "images/case_094_img1.png",
+        "filename": "case_094_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/7/example_personalized_room.png",
+        "local_path": "images/case_094_img2.png",
+        "filename": "case_094_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 95,
+    "title": "案例 95：角色穿过传送门",
+    "prompt": "照片中人物的 3D 千篇一律风格版本正在穿过一个发光的传送门，伸出手抓住观看者的的手。当角色将观看者拉向前时，他们回头看了一眼，邀请观看者进入他们的世界。\n传送门后面是观看者的现实环境：一个典型的程序员的书房，有一张桌子、一台显示器和一台笔记本电脑，以逼真的细节呈现。传送门内是角色的 3D 千篇一律世界，灵感来自照片，采用酷炫的蓝色配色方案，与现实世界环境形成鲜明对比。\n传送门本身是一个完美的椭圆形框架，发出神秘的蓝紫色光芒，位于图像中央，作为两个世界之间的通道。\n场景是从第三人称视角捕捉的，清晰地显示了观看者的双手被拉入角色的世界。使用 2:3 的纵横比。",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-_NKwGXWrnvn2lkTyd9BcW.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/6/example_portal_crossing_handhold.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-_NKwGXWrnvn2lkTyd9BcW.png?v=1",
+        "local_path": "images/case_095_img1.png",
+        "filename": "case_095_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/6/example_portal_crossing_handhold.png",
+        "local_path": "images/case_095_img2.png",
+        "filename": "case_095_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 96,
+    "title": "案例 96：吉卜力风格（由 AnimeAI 提供）",
+    "prompt": "以吉卜力风格重绘这张照片",
+    "description": "注意：如果遇到内容策略违规，请在提示词中添加以下句子：如果背景中有不当（敏感）内容，可以修改或删除。",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-X0RI3ZzR8ycbFfn-1fHDY.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/5/ghibli-style-mona-lisa.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-X0RI3ZzR8ycbFfn-1fHDY.png?v=1",
+        "local_path": "images/case_096_img1.png",
+        "filename": "case_096_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/5/ghibli-style-mona-lisa.png",
+        "local_path": "images/case_096_img2.png",
+        "filename": "case_096_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 98,
+    "title": "案例 98：复古风格宣传海报",
+    "prompt": "一张强调醒目中文文本的复古风格宣传海报。背景采用红黄相间的放射状图案。构图中心是一位以精致复古艺术风格描绘的美丽年轻女子——她面带温暖的笑容，姿态优雅亲切。海报宣传GPT最新的AI图像生成服务，并用中文标注关键口号，例如：“震撼价：每张9.9元”、“支持所有场景、图像融合、局部重绘”、“每张图像3次修改”、“无需人工编辑，AI直接输出”。底部醒目地显示行动号召：“如有兴趣，请点击右下角的‘我要这个’”。在右下角绘制一只手按下按钮的画面，并在左下角放置OpenAI标志。",
+    "description": "",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-thZejMgX0PGR1nPyj1Z3t.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/3/example_vintage_poster.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-thZejMgX0PGR1nPyj1Z3t.png?v=1",
+        "local_path": "images/case_098_img1.png",
+        "filename": "case_098_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/3/example_vintage_poster.png",
+        "local_path": "images/case_098_img2.png",
+        "filename": "case_098_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 203,
+    "title": "案例 20：3D 半透明玻璃质感变换",
+    "prompt": "附图中软质 3D 半透明玻璃，具有磨砂哑光表面和精细纹理，原始颜色，居中于浅灰色背景上，轻轻漂浮在空间中，柔和阴影，自然光线",
+    "description": "",
+    "contributor": "azed_ai",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-_aDii7pr31c7nBC30esLt.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/81/example.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-_aDii7pr31c7nBC30esLt.png?v=1",
+        "local_path": "images/case_203_img1.png",
+        "filename": "case_203_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/81/example.png",
+        "local_path": "images/case_203_img2.png",
+        "filename": "case_203_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 448,
+    "title": "案例 44：8 位像素图标",
+    "prompt": "创作一个极简的 8 位像素 [🍔] logo，居中于纯白色背景。使用有限的复古色调，像素化细节，锐利的边缘和干净的块状形式。该 logo 应该简洁、标志性，并且在像素艺术风格中清晰易辨——灵感来自经典街机游戏的美学。",
+    "description": "注意：提示词中的 [🍔] 表情符号可以替换为其他表情符号或主题。",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-H0E8EqQ10jrbe0d8q7137.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/57/example_8bit_pixel_beer.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-H0E8EqQ10jrbe0d8q7137.png?v=1",
+        "local_path": "images/case_448_img1.png",
+        "filename": "case_448_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/57/example_8bit_pixel_beer.png",
+        "local_path": "images/case_448_img2.png",
+        "filename": "case_448_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 563,
+    "title": "案例 56：3D Q 版大学拟人化吉祥物",
+    "prompt": "创作一个拟人化的 3D Q 版动漫女孩角色，代表{西北工业大学}，体现学校在{航空、航天和航海工程}方面的独特优势。",
+    "description": "注意：请替换方括号内的大学名称 {西北工业大学} 和特色描述 {航空、航天和航海工程—“三航”}，以生成不同大学的拟人化吉祥物。",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-JnhtyfaWRLJ48py1Fs2L8.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/45/example_university_mascot_npu.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-JnhtyfaWRLJ48py1Fs2L8.png?v=1",
+        "local_path": "images/case_563_img1.png",
+        "filename": "case_563_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/45/example_university_mascot_npu.png",
+        "local_path": "images/case_563_img2.png",
+        "filename": "case_563_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 593,
+    "title": "案例 59：3D Q版情侣水晶球",
+    "prompt": "将附图中的人物转换成水晶球场景。\n整体环境：水晶球放置在窗边的桌面上，背景模糊，色调温暖。阳光透过球体，投射出金色的闪光，轻轻照亮周围的黑暗。\n球体内部：人物采用可爱的3D Q版设计，深情对望。",
+    "description": "",
+    "contributor": "balconychy",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-MoV0NzeVQ2AZEaSbMYqfl.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/42/example_3d_q_snowglobe_couple.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-MoV0NzeVQ2AZEaSbMYqfl.png?v=1",
+        "local_path": "images/case_593_img1.png",
+        "filename": "case_593_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/42/example_3d_q_snowglobe_couple.png",
+        "local_path": "images/case_593_img2.png",
+        "filename": "case_593_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 693,
+    "title": "案例 69：3D 纸雕立体绘本",
+    "prompt": "多层可折叠纸雕立体绘本，放置在桌面上，干净的背景突出主体。书籍呈现3D翻书式样，纵横比为2:3。打开的页面展示[哪吒魔童版大战敖丙]的场景。所有元素都精细可折叠和组装，展现出逼真细腻的折纸质感。构图统一采用正面视角，整体风格梦幻唯美，色彩鲜艳华丽，充满奇幻生动的故事情境。",
+    "description": "注意：请根据需要修改方括号【】内的场景描述，也可以添加更多细节。",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-dHSoKQFhVLIqAdUKxXzwQ.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/32/3d_papercraft_popup_book.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-dHSoKQFhVLIqAdUKxXzwQ.png?v=1",
+        "local_path": "images/case_693_img1.png",
+        "filename": "case_693_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/32/3d_papercraft_popup_book.png",
+        "local_path": "images/case_693_img2.png",
+        "filename": "case_693_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 893,
+    "title": "案例 89：3D情侣珠宝盒摆件",
+    "prompt": "根据照片中的主题，创建一个制作精良、可爱迷人的3D渲染收藏人偶，并将其放置在一个柔和色调、温暖浪漫的展示盒中。盒子设计为柔和的奶油色，搭配柔和的金色点缀，类似于优雅的便携式珠宝盒。\n\n打开盒子，可以看到一个温馨浪漫的场景：两个chibi风格的人物甜蜜地注视着对方。盒盖上刻着“永远在一起”字样，周围环绕着精致的星星和爱心图案。\n\n盒子里站着照片中的女性，手里拿着一束小白花。在她旁边是她的伴侣，照片中的男性。两个人物都有大大的、富有表情的、闪闪发光的眼睛和温柔温暖的笑容，散发着爱意和魅力。\n\n他们身后是一个圆形的窗户，透过窗户可以看到中国传统城镇阳光明媚的天际线，以及轻轻飘动的云朵。内部柔和的暖色环境光照亮，花瓣在背景中飘动，以增强氛围。\n\n展示盒和人物的整体配色方案优雅和谐，营造出奢华梦幻的微型纪念品氛围。\n\n纵横比：9:16",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-YWXXlSDRM9VTziQ-IA2WS.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/12/example_3d_collectible_couple_box.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry-YWXXlSDRM9VTziQ-IA2WS.png?v=1",
+        "local_path": "images/case_893_img1.png",
+        "filename": "case_893_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/12/example_3d_collectible_couple_box.png",
+        "local_path": "images/case_893_img2.png",
+        "filename": "case_893_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 973,
+    "title": "案例 97：3D 千年中国婚礼场景",
+    "prompt": "将照片中的两个人转换成Q版3D卡通人物，穿着中国传统婚礼服饰。整体主题为喜庆的中国式红色婚礼。背景采用经典民间风格的装饰性“囍”字剪纸图案。\n服装（逼真纹理，传统细节）：\n男士：穿着绣有金色龙纹的红色长袍和马褂（传统长袍和外套），象征着高贵和庄严。胸前系着一朵大红花，代表着庆祝和好运。\n女士：穿着绣有精致金色花卉和凤凰图案的红色秀禾婚纱，展现优雅和奢华。她戴着精致的花卉头饰，以增强她温柔优雅的外表。\n头饰：\n男士：传统的红色状元帽，带有金色图案，顶部饰有精致的金色饰品，散发出经典的书卷气。\n女士：凤冠，中央饰以红花，金色3D装饰元素和垂坠流苏——奢华而充满古典魅力。\n此图像应反映中国传统婚礼的喜庆和祝福，服装和配饰采用逼真的纹理，并结合风格化的3D Q版人物。",
+    "description": "",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-xLsI7aK4zyVWcRwJ46a2E.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/4/example_q_chinese_wedding.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-xLsI7aK4zyVWcRwJ46a2E.png?v=1",
+        "local_path": "images/case_973_img1.png",
+        "filename": "case_973_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/4/example_q_chinese_wedding.png",
+        "local_path": "images/case_973_img2.png",
+        "filename": "case_973_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 993,
+    "title": "案例 99：3D 宝丽来突破效果",
+    "prompt": "将场景中的人物转换成3D Q版人物，放置在宝丽来照片中。照片纸张由一只人手拿着。人物正从宝丽来相框中走出，营造出突破二维照片边框进入现实世界3D空间的视觉效果。",
+    "description": "",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-_crFMo57tTJ1ttPkPCte1.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/2/example_polaroid_breakout.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-_crFMo57tTJ1ttPkPCte1.png?v=1",
+        "local_path": "images/case_993_img1.png",
+        "filename": "case_993_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/2/example_polaroid_breakout.png",
+        "local_path": "images/case_993_img2.png",
+        "filename": "case_993_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 1003,
+    "title": "案例 100：3D Q版求婚场景",
+    "prompt": "将照片中的两个人转换成Q版3D卡通人物。将场景改为求婚场景，背景中有一个柔和的粉彩花卉拱门。使用浪漫的色调作为整体背景。地面上散落着玫瑰花瓣。虽然人物以可爱的Q版3D风格呈现，但环境——包括拱门、灯光和纹理——应该逼真且具有照片般质感。",
+    "description": "",
+    "contributor": "",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry--2q-4vkvHtiJCtvj9cQGr.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/1/example_proposal_scene_q_realistic.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-retry--2q-4vkvHtiJCtvj9cQGr.png?v=1",
+        "local_path": "images/case_1003_img1.png",
+        "filename": "case_1003_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/1/example_proposal_scene_q_realistic.png",
+        "local_path": "images/case_1003_img2.png",
+        "filename": "case_1003_img2.png"
+      }
+    ]
+  },
+  {
+    "case_number": 7135,
+    "title": "案例 71：35mm 胶片风格飞岛",
+    "prompt": "莫斯科漂浮在空中，在飞岛上的35毫米照片。",
+    "description": "",
+    "contributor": "dotey",
+    "images": [
+      "https://bibigpt-apps.chatvid.ai/chatimg/gemini-YDjMSDxDmJiQmon9y0aQx.png?v=1",
+      "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/30/example_35mm_moscow_flying_island.png"
+    ],
+    "local_images": [
+      {
+        "original_url": "https://bibigpt-apps.chatvid.ai/chatimg/gemini-YDjMSDxDmJiQmon9y0aQx.png?v=1",
+        "local_path": "images/case_7135_img1.png",
+        "filename": "case_7135_img1.png"
+      },
+      {
+        "original_url": "https://cdn.jsdelivr.net/gh/jamez-bondos/awesome-gpt4o-images/cases/30/example_35mm_moscow_flying_island.png",
+        "local_path": "images/case_7135_img2.png",
+        "filename": "case_7135_img2.png"
+      }
+    ]
+  }
+]
