@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useFavorites } from '@/hooks/useFavorites';
 import { useState } from 'react';
 import type { Prompt } from '@/types/prompt';
+import { LLMChat } from '@/components/LLMChat';
 
 interface PromptDetailClientProps {
   prompt: Prompt | undefined;
@@ -40,7 +41,7 @@ export function PromptDetailClient({ prompt }: PromptDetailClientProps) {
   };
 
   const handleJumpToMain = () => {
-    const mainSiteUrl = process.env.NEXT_PUBLIC_MAIN_SITE_URL || 'http://localhost:3000';
+    const mainSiteUrl = process.env.NEXT_PUBLIC_MAIN_SITE_URL || 'https://boimage.qtq.cc.cd';
     const encodedPrompt = encodeURIComponent(prompt.prompt);
     window.open(`${mainSiteUrl}/text-image/create?prompt=${encodedPrompt}`, '_blank');
   };
@@ -164,6 +165,9 @@ export function PromptDetailClient({ prompt }: PromptDetailClientProps) {
               </Link>
             </div>
           </div>
+
+          {/* LLM Chat */}
+          <LLMChat currentPrompt={prompt.prompt} />
 
           {/* Tips */}
           <div className="mt-6 bg-white rounded-lg shadow-lg p-6">

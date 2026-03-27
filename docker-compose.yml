@@ -1,0 +1,23 @@
+services:
+  banana-prompts-hub:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: banana-prompts-hub
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - LLM_API_URL=${LLM_API_URL:-https://api.openai.com/v1}
+      - LLM_API_KEY=${LLM_API_KEY}
+      - LLM_MODEL=${LLM_MODEL:-gpt-4o-mini}
+      - MAIN_SITE_URL=${MAIN_SITE_URL:-https://boimage.qtq.cc.cd}
+    env_file:
+      - .env.local
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:3000"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s

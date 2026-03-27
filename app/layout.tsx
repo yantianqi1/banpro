@@ -36,7 +36,7 @@ export default function RootLayout({
         <footer className="bg-gray-800 text-white py-6">
           <div className="container mx-auto px-4 text-center">
             <p className="text-sm opacity-80">
-              数据来源：大香蕉提示词案例库 | 图片遵循 CC BY 4.0 协议
+              数据来源：<a href="https://nanobanana-hub.com/" target="_blank" rel="noopener noreferrer" className="hover:underline">nanobanana-hub.com</a> | 图片遵循 CC BY 4.0 协议
             </p>
           </div>
         </footer>
